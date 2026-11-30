@@ -235,3 +235,52 @@ footer a:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
 
 .book-history-note{border-inline-start:2px solid var(--line-strong);padding:8px 14px;color:var(--muted);font-size:.9rem;line-height:1.6}
 .record-sources{flex-wrap:wrap}
+
+.nav-about { display: flex; align-items: center; position: relative; }
+.nav-about-menu > summary {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  min-height: 44px;
+  color: var(--accent);
+  cursor: pointer;
+  list-style: none;
+}
+.nav-about-menu > summary::-webkit-details-marker { display: none; }
+.nav-about-menu > summary::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 1px 1px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.nav-about-menu[open] > summary::after { transform: translateY(2px) rotate(225deg); }
+.nav-submenu {
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline-start: 0;
+  z-index: 5;
+  min-width: max-content;
+  padding: 2px 5px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+.main-nav .nav-submenu a { display: flex; align-items: center; min-height: 44px; padding: 0 12px; }
+.about-intro p a { text-decoration: underline; text-underline-offset: .18em; }
+.about-history { border-top: 1px solid var(--line); padding-top: 36px; }
+.about-history h2 {
+  scroll-margin-block-start: 24px;
+  margin: 0 0 24px;
+  font: normal clamp(32px, 4vw, 46px)/1.16 var(--serif);
+  letter-spacing: -.025em;
+}
+@media (max-width: 740px) {
+  .site-header:not(.has-nav-toggle) .nav-toggle { display: none; }
+  .site-header:not(.has-nav-toggle) .main-nav { display: flex; }
+  .nav-about { display: block; border-bottom: 1px solid var(--line); }
+  .main-nav .nav-about > a { padding-inline-end: 48px; border: 0; }
+  .nav-about-menu > summary { position: absolute; inset: 0 0 auto auto; width: 44px; min-height: 46px; }
+  .nav-submenu { position: static; min-width: 0; padding: 0; border: 0; }
+  .main-nav .nav-submenu a { padding-inline-start: 18px; }
+}
