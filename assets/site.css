@@ -284,3 +284,17 @@ footer a:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
   .nav-submenu { position: static; min-width: 0; padding: 0; border: 0; }
   .main-nav .nav-submenu a { padding-inline-start: 18px; }
 }
+
+.detail-art img.detail-cover[width] {
+  display: block;
+  width: auto;
+  max-width: 100%;
+}
+.detail-art .book-source-note {
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.award-subheading {
+  margin: 2.4em 0 .4em;
+  font: normal clamp(24px, 3.6vw, 38px)/1.2 var(--serif);
+}
