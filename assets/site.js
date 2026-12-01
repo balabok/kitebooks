@@ -45,6 +45,8 @@
   const series=document.getElementById('series');
   const pdf=document.getElementById('pdf');
   const count=document.getElementById('filter-count');
+  const countUnit=document.getElementById('filter-unit');
+  const pluralRules=new Intl.PluralRules(document.documentElement.lang);
   const empty=document.getElementById('filter-empty');
   const records=Array.from(document.querySelectorAll('.catalog-row'));
   const groups=Array.from(document.querySelectorAll('.year-group'));
@@ -66,6 +68,10 @@
     });
     groups.forEach(g=>g.hidden=!g.querySelector('.catalog-row:not([hidden])'));
     count.textContent=String(visible);
+    if(countUnit){
+      const form=pluralRules.select(visible);
+      countUnit.textContent=countUnit.dataset[form] || countUnit.dataset.other;
+    }
     empty.hidden=visible!==0;
     const p=new URLSearchParams();
     if(search.value.trim())p.set('q',search.value.trim());
