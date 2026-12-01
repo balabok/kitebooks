@@ -50,7 +50,7 @@
   const empty=document.getElementById('filter-empty');
   const records=Array.from(document.querySelectorAll('.catalog-row'));
   const groups=Array.from(document.querySelectorAll('.year-group'));
-  const norm=s=>String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase().trim();
+  const norm=s=>String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase().replace(/(\d)[-‐‑‒–—](?=\d)/g,'$1').trim();
   const params=new URLSearchParams(location.search);
   if(params.get('q'))search.value=params.get('q');
   if(params.get('year'))year.value=params.get('year');
