@@ -417,14 +417,34 @@ def build_language(books, by_id, language, ui, settings):
     write_file(SITE/current, render(language+'-home', {'total':count,'home_unit':home_unit,'featured':featured,**counts,**recognition}))
 
 
+def redirect_page(language, previous_id, book):
+    former = destination(language, 'books', previous_id)
+    target = destination(language, 'books', book['id']).parent
+    href = esc(relative(former, target) + '/')
+    canonical = esc(CANONICAL + target.as_posix() + '/')
+    title = esc(book['title'])
+    label = {'ru': 'Перейти к изданию', 'et': 'Ava väljaanne', 'en': 'View this edition'}[language]
+    return (f'<!doctype html>\n<html lang="{language}"><head><meta charset="utf-8">\n'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+            f'<title>{title} · KITE</title>\n<meta name="robots" content="noindex, follow">\n'
+            f'<link rel="canonical" href="{canonical}">\n<meta http-equiv="refresh" content="0; url={href}">\n'
+            f'</head><body><p><a href="{href}">{label} · <span lang="{esc(book["title_language"])}">'
+            f'{title}</span></a></p></body></html>\n')
+
+
 def validate(books, settings):
     ids = {book['id'] for book in books}
+    aliases = set()
     if not books or len(ids) != len(books):
         raise ValueError('The catalogue must contain unique edition IDs.')
     for book in books:
         ident = book['id']
         if not EDITION_ID.fullmatch(ident) or not book.get('title') or not isinstance(book.get('year'), int):
             raise ValueError(f'Invalid edition: {ident}')
+        for alias in book.get('legacy_ids', []):
+            if not EDITION_ID.fullmatch(alias) or alias in ids or alias in aliases:
+                raise ValueError(f'Invalid or conflicting redirect from {alias} to {ident}')
+            aliases.add(alias)
         cover = book.get('cover')
         if cover:
             path = Path(cover)
@@ -440,8 +460,8 @@ def validate(books, settings):
             raise ValueError(f'Unknown related edition on {ident}: {set(related) - ids}')
     # A missing entry should never silently orphan a published edition.
     existing = {p.parent.name for lang in LANGUAGES for p in (SITE/lang/'books').glob('*/index.html')}
-    if existing - ids:
-        raise ValueError(f'Published editions missing from books.json: {sorted(existing - ids)}')
+    if orphaned := existing - ids - aliases:
+        raise ValueError(f'Published editions missing from books.json: {sorted(orphaned)}')
 
 
 def main():
@@ -459,8 +479,14 @@ def main():
         write_file(SOURCE/'books.json', json.dumps(books, ensure_ascii=False, indent=2)+'\n')
     validate(books, settings)
     by_id = {book['id']: book for book in books}
+    redirect_paths = set()
     for lang in LANGUAGES:
         build_language(books, by_id, lang, ui[lang], settings)
+        for book in books:
+            for alias in book.get('legacy_ids', []):
+                page = SITE / destination(lang, 'books', alias)
+                write_file(page, redirect_page(lang, alias, book))
+                redirect_paths.add(page)
     static_pages = [SITE / 'index.html']
     static_pages.extend(SITE/destination(lang, section) for lang in LANGUAGES
                         for section in ('about', 'history', 'contact', 'support'))
@@ -473,7 +499,7 @@ def main():
     write_file(SITE/'robots.txt', 'User-agent: *\nAllow: /\nSitemap: ' + CANONICAL + 'sitemap.xml\n')
     # The static About, History, Contact and Support pages remain editable in place.
     urls = [CANONICAL] + [CANONICAL+str(p.parent.relative_to(SITE))+'/' for l in LANGUAGES
-                           for p in sorted((SITE/l).rglob('index.html'))]
+                           for p in sorted((SITE/l).rglob('index.html')) if p not in redirect_paths]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     xml += ''.join(f'  <url><loc>{esc(url)}</loc></url>\n' for url in urls) + '</urlset>\n'
     ElementTree.fromstring(xml)

@@ -3963,8 +3963,7 @@
         "en": "Other books by this author"
       },
       "ids": [
-        "b29257463",
-        "b29481272"
+        "b29257463"
       ]
     },
     "schema_people": {
@@ -5571,9 +5570,9 @@
       "en": "Estonian"
     },
     "edition_format": {
-      "ru": "Печатное издание",
-      "et": "Trükiraamat",
-      "en": "Print edition"
+      "ru": "Только печатное издание",
+      "et": "Ainult trükis",
+      "en": "Print only"
     },
     "ester_id": "b29257463",
     "language_code": "est",
@@ -5650,15 +5649,6 @@
       }
     ],
     "bibliographic_credits": "Väli, Hendrik (1986-) [koostaja]; Väli, Hendrik (1986-) [illustreerija]; Väli, Hendrik (1986-) [kujundaja]",
-    "variant": {
-      "id": "b29481272",
-      "label": {
-        "ru": "Электронная книга",
-        "et": "E-raamat",
-        "en": "E-book"
-      },
-      "link": "ktrn · ISBN 9789949920273"
-    },
     "related": {
       "label": {
         "ru": "Другие книги автора",
@@ -5666,7 +5656,6 @@
         "en": "Other books by this author"
       },
       "ids": [
-        "b29481272",
         "b44739886"
       ]
     },
@@ -5678,150 +5667,10 @@
       }
     },
     "ester_physical_description": "69, [2] lk. : ill. ; 21 cm",
-    "pages_ester": "69, [2]"
-  },
-  {
-    "id": "b29481272",
-    "title": "ktrn",
-    "title_language": "et",
-    "type": "ebook",
-    "author": "Katrin Väli",
-    "author_index": [
-      "Katrin Väli"
-    ],
-    "imprint": "Kite",
-    "series": null,
-    "isbn": [
-      "9789949920273"
-    ],
-    "year": 2013,
-    "publisher": "Kite",
-    "place": "Tallinn",
-    "language": {
-      "ru": "Эстонский",
-      "et": "eesti",
-      "en": "Estonian"
-    },
-    "edition_format": {
-      "ru": "Электронная книга (EPUB)",
-      "et": "E-raamat (EPUB)",
-      "en": "E-book (EPUB)"
-    },
-    "ester_id": "b29481272",
-    "language_code": "est",
-    "identifier": "b29481272",
-    "verification_status": "publisher-registered-epub, copy-unverified",
-    "cover": null,
-    "description": {
-      "ru": [
-        "В десятом сборнике Катрин Вяли новые стихи соседствуют с написанными десятилетия назад. Один образ переходит из текста в рисунок – птицы, которые появляются в стихах, возвращаются силуэтами в оформлении Хендрика Вяли."
-      ],
-      "et": [
-        "Katrin Väli kümnendas kogus on koos uuemad ja aastakümnete eest kirjutatud luuletused. Värssides korduv linnumotiiv jõuab ka Hendrik Väli kujundusse, kus linde näeb siluettidena."
-      ],
-      "en": [
-        "Katrin Väli’s tenth collection places recent poems alongside work written decades earlier. Birds are a recurring presence in the poems and reappear as silhouettes in Hendrik Väli’s design."
-      ]
-    },
-    "description_sources": [
-      {
-        "url": "https://www.sirp.ee/rueuedad-ja-plueued/",
-        "label": "Sirp"
-      }
-    ],
-    "sources": [
-      {
-        "url": "https://www.ester.ee/record=b2948127~S1*est",
-        "label": {
-          "ru": "Запись издания в ESTER",
-          "et": "Väljaande kirje e-kataloogis ESTER",
-          "en": "Edition record in ESTER"
-        }
-      },
-      {
-        "url": "https://zenodo.org/records/22205912",
-        "label": {
-          "ru": "Данные национальной библиографии Эстонии",
-          "et": "Eesti rahvusbibliograafia andmestik",
-          "en": "Estonian National Bibliography dataset"
-        }
-      },
-      {
-        "url": "https://www.oblaka.ee/publishing-house-kite/",
-        "label": {
-          "ru": "Прежний сайт издательства",
-          "et": "Kirjastuse varasem veebileht",
-          "en": "Publisher’s previous website"
-        }
-      },
-      {
-        "url": "https://www.looming.ee/luuleulevaade-2013/",
-        "label": "Looming — luuleülevaade 2013"
-      }
-    ],
-    "credits": [
-      {
-        "role": {
-          "ru": "Составление",
-          "et": "Koostaja",
-          "en": "Compilation"
-        },
-        "name": "Hendrik Väli"
-      },
-      {
-        "role": {
-          "ru": "Иллюстрации",
-          "et": "Illustratsioonid",
-          "en": "Illustrations"
-        },
-        "name": "Hendrik Väli"
-      },
-      {
-        "role": {
-          "ru": "Оформление и дизайн",
-          "et": "Kujundus",
-          "en": "Design"
-        },
-        "name": "Hendrik Väli"
-      }
-    ],
-    "bibliographic_credits": "Väli, Hendrik (1986-) [koostaja]; Väli, Hendrik (1986-) [illustreerija]; Väli, Hendrik (1986-) [kujundaja]",
-    "variant": {
-      "id": "b29257463",
-      "label": {
-        "ru": "Бумажное издание",
-        "et": "Trükiväljaanne",
-        "en": "Print edition"
-      },
-      "link": "ktrn · ISBN 9789949920266"
-    },
-    "related": {
-      "label": {
-        "ru": "Другие книги автора",
-        "et": "Sama autori raamatuid",
-        "en": "Other books by this author"
-      },
-      "ids": [
-        "b29257463",
-        "b44739886"
-      ]
-    },
-    "medium": "ebook",
-    "schema_extra": {
-      "bookFormat": "https://schema.org/EBook"
-    },
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Katrin Väli"
-      }
-    },
-    "edition_note": {
-      "ru": "ESTER описывает этот EPUB по печатному изданию. Цифровой экземпляр пока не найден.",
-      "et": "ESTERi EPUB-väljaande kirje põhineb trükiväljaandel. Digieksemplari ei ole seni leitud.",
-      "en": "ESTER describes this EPUB from the print edition. A digital copy has yet to be located."
-    },
-    "ester_physical_description": "1 e-raamat"
+    "pages_ester": "69, [2]",
+    "legacy_ids": [
+      "b29481272"
+    ]
   },
   {
     "id": "b29885838",
@@ -6152,9 +6001,9 @@
       "en": "Russian"
     },
     "edition_format": {
-      "ru": "Печатное издание",
-      "et": "Trükiraamat",
-      "en": "Print edition"
+      "ru": "Только печатное издание",
+      "et": "Ainult trükis",
+      "en": "Print only"
     },
     "ester_id": "b29519317",
     "language_code": "rus",
@@ -6209,7 +6058,7 @@
       },
       {
         "url": "https://rahvaraamat.ee/ru/knigi/hudozestvennaa-literatura/sovremennaa-proza/volsebnyj-i-groznyj-mir-prirody/96582",
-        "label": "Библиографическая карточка и обложка: Rahva Raamat"
+        "label": "Rahva Raamat"
       }
     ],
     "credits": [
@@ -6247,25 +6096,6 @@
       }
     ],
     "bibliographic_credits": "Filimonov, P. I (1975-) [tõlkija]; Titova, Olga (1966-) [toimetaja]; Pärn, Priit (1946-) [illustreerija]; Куузик, Кюлли [kujundaja]",
-    "variant": {
-      "id": "b29977265",
-      "label": {
-        "ru": "Связанная библиографическая запись",
-        "et": "Seotud bibliograafiakirje",
-        "en": "Related bibliographic record"
-      },
-      "link": "Волшебный и грозный мир природы · ISBN 9789949944408"
-    },
-    "related": {
-      "label": {
-        "ru": "Другие книги автора",
-        "et": "Sama autori raamatuid",
-        "en": "Other books by this author"
-      },
-      "ids": [
-        "b29977265"
-      ]
-    },
     "medium": "print",
     "awards": [
       {
@@ -6353,202 +6183,10 @@
         "name": "Mehis Heinsaar"
       }
     },
-    "ester_physical_description": "160 lk. : ill. ; 24 cm"
-  },
-  {
-    "id": "b29977265",
-    "title": "Волшебный и грозный мир природы",
-    "title_language": "ru",
-    "type": "ebook",
-    "author": "Mehis Heinsaar",
-    "author_index": [
-      "Mehis Heinsaar"
-    ],
-    "imprint": "Kite",
-    "series": null,
-    "isbn": [
-      "9789949944408"
-    ],
-    "year": 2013,
-    "publisher": "Kite",
-    "place": "Таллинн",
-    "language": {
-      "ru": "Русский",
-      "et": "vene",
-      "en": "Russian"
-    },
-    "edition_format": {
-      "ru": "Электронная книга (EPUB)",
-      "et": "E-raamat (EPUB)",
-      "en": "E-book (EPUB)"
-    },
-    "ester_id": "b29977265",
-    "language_code": "rus",
-    "identifier": "b29977265",
-    "verification_status": "publisher-registered-epub, copy-unverified",
-    "cover": null,
-    "description": {
-      "ru": [
-        "В рассказах Мехиса Хейнсаара можно узнать имена реальных жителей Эстонии, но поступки их литературных двойников подчиняются фантазии автора. Для русского перевода П. И. Филимонова Хейнсаар прислал свои варианты нескольких рассказов. Рисунки выполнил Прийт Пярн."
-      ],
-      "et": [
-        "Mehis Heinsaare novellides kannavad mõned tegelased Eestis tuntud inimeste nimesid, ent nende teod sünnivad kirjaniku kujutlusest. Venekeelse tõlke jaoks saatis Heinsaar P. I. Filimonovile mitme loo autorivariandi. Pildid joonistas Priit Pärn."
-      ],
-      "en": [
-        "Some characters in Mehis Heinsaar’s stories bear the names of real people in Estonia, but their exploits are entirely his invention. For the Russian translation, Heinsaar sent P. I. Filimonov his own versions of several stories. Priit Pärn provided the illustrations."
-      ]
-    },
-    "description_sources": [
-      {
-        "url": "https://plug.ee/2013/08/magiya-i-neobyasnimosti-mehisa-heynsa/",
-        "label": "plug.ee"
-      }
-    ],
-    "sources": [
-      {
-        "url": "https://www.ester.ee/record=b2997726~S1*est",
-        "label": {
-          "ru": "Запись издания в ESTER",
-          "et": "Väljaande kirje e-kataloogis ESTER",
-          "en": "Edition record in ESTER"
-        }
-      },
-      {
-        "url": "https://zenodo.org/records/22205912",
-        "label": {
-          "ru": "Данные национальной библиографии Эстонии",
-          "et": "Eesti rahvusbibliograafia andmestik",
-          "en": "Estonian National Bibliography dataset"
-        }
-      },
-      {
-        "url": "https://www.oblaka.ee/publishing-house-kite/",
-        "label": {
-          "ru": "Прежний сайт издательства",
-          "et": "Kirjastuse varasem veebileht",
-          "en": "Publisher’s previous website"
-        }
-      },
-      {
-        "url": "https://ewod.ut.ee/h/mehisheinsaar/prose/",
-        "label": "Estonian Writers’ Online Dictionary (Tartu Ülikool)"
-      }
-    ],
-    "credits": [
-      {
-        "role": {
-          "ru": "Перевод",
-          "et": "Tõlge",
-          "en": "Translation"
-        },
-        "name": "P. I Filimonov"
-      },
-      {
-        "role": {
-          "ru": "Редактура",
-          "et": "Toimetamine",
-          "en": "Editing"
-        },
-        "name": "Olga Titova"
-      },
-      {
-        "role": {
-          "ru": "Иллюстрации",
-          "et": "Illustratsioonid",
-          "en": "Illustrations"
-        },
-        "name": "Priit Pärn"
-      },
-      {
-        "role": {
-          "ru": "Оформление и дизайн",
-          "et": "Kujundus",
-          "en": "Design"
-        },
-        "name": "Кюлли Куузик"
-      }
-    ],
-    "bibliographic_credits": "Filimonov, P. I (1975-) [tõlkija]; Titova, Olga (1966-) [toimetaja]; Pärn, Priit (1946-) [illustreerija]; Куузик, Кюлли [kujundaja]",
-    "variant": {
-      "id": "b29519317",
-      "label": {
-        "ru": "Бумажное издание",
-        "et": "Trükiväljaanne",
-        "en": "Print edition"
-      },
-      "link": "Волшебный и грозный мир природы · ISBN 9789949920297"
-    },
-    "related": {
-      "label": {
-        "ru": "Другие книги автора",
-        "et": "Sama autori raamatuid",
-        "en": "Other books by this author"
-      },
-      "ids": [
-        "b29519317"
-      ]
-    },
-    "award_details": [
-      {
-        "heading": {
-          "ru": "Премии и номинации",
-          "et": "Auhinnad ja nominatsioonid",
-          "en": "Awards and nominations"
-        },
-        "entries": [
-          {
-            "text": {
-              "ru": "П. И. Филимонов был номинирован на премию фонда «Капитал культуры Эстонии» за 2013 год за два перевода на русский язык – книг Мехиса Хейнсаара и Андрея Хвостова.",
-              "et": "P. I. Filimonov kandideeris Eesti Kultuurkapitali kirjanduse sihtkapitali 2013. aasta tõlkeauhinnale Mehis Heinsaare ja Andrei Hvostovi raamatute tõlkimise eest vene keelde.",
-              "en": "P. I. Filimonov was nominated for the Cultural Endowment of Estonia’s 2013 translation award for his Russian versions of books by both Mehis Heinsaar and Andrei Hvostov."
-            },
-            "sources": [
-              {
-                "url": "https://www.kulka.ee/endowments/literature/annual-awards/2011/2013-2014-nominations",
-                "label": "Eesti Kultuurkapital"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "heading": {
-          "ru": "Награды оригиналов и других изданий",
-          "et": "Algteoste ja muude väljaannete tunnustused",
-          "en": "Recognition for original works and other editions"
-        },
-        "entries": [
-          {
-            "text": {
-              "ru": "Эстонский оригинал «Ebatavaline ja ähvardav loodus» был номинирован на годовую премию фонда «Капитал культуры Эстонии» по прозе за 2010 год.",
-              "et": "Eestikeelne algteos „Ebatavaline ja ähvardav loodus“ kandideeris Eesti Kultuurkapitali kirjanduse sihtkapitali 2010. aasta proosaauhinnale.",
-              "en": "The Estonian original, Ebatavaline ja ähvardav loodus, was nominated for the Cultural Endowment of Estonia’s 2010 prose award."
-            },
-            "sources": [
-              {
-                "url": "https://www.luts.ee/et/kirjandusauhinnad-kultuurkapitali-proosaauhind",
-                "label": "Tartu Linnaraamatukogu"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "schema_extra": {
-      "bookFormat": "https://schema.org/EBook"
-    },
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Mehis Heinsaar"
-      }
-    },
-    "edition_note": {
-      "ru": "ESTER описывает этот EPUB по печатному изданию. Цифровой экземпляр пока не найден.",
-      "et": "ESTERi EPUB-väljaande kirje põhineb trükiväljaandel. Digieksemplari ei ole seni leitud.",
-      "en": "ESTER describes this EPUB from the print edition. A digital copy has yet to be located."
-    },
-    "ester_physical_description": "1 e-raamat"
+    "ester_physical_description": "160 lk. : ill. ; 24 cm",
+    "legacy_ids": [
+      "b29977265"
+    ]
   },
   {
     "id": "b29974124",

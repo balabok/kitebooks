@@ -4,6 +4,8 @@ Kite’s three-language publishing archive is a static site hosted on GitHub Pag
 
 The master catalogue is in [_catalogue/books.json](_catalogue/books.json). One record represents one edition. The permanent ID determines its existing URLs in Estonian, Russian and English. Records can share an ISBN when publication evidence identifies separate editions.
 
+An edition can list former catalogue IDs in `legacy_ids`. Their URLs redirect to its current page in the same language and are excluded from the catalogue counts and sitemap.
+
 To rebuild the catalogue with Python 3 and Pillow installed, run:
 
 ```sh
