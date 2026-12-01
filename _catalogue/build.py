@@ -127,8 +127,12 @@ def edition_label(book):
     return f'{book["title"]} · {issue}' if issue else book['title']
 
 
+def byline(book, language):
+    return sequence(loc(book.get('author'), language))
+
+
 def author_label(book, language, ui):
-    return loc(book.get('author'), language) or ui['collective']
+    return ' · '.join(byline(book, language)) or ui['collective']
 
 
 def search_string(book):
@@ -302,7 +306,8 @@ def detail_page(book, language, ui, by_id):
         if people:
             schema[k] = people
     if 'author' not in schema and book.get('author'):
-        schema['author'] = {'@type':'Person','name':author}
+        people = [{'@type': 'Person', 'name': name} for name in byline(book, language)]
+        schema['author'] = people[0] if len(people) == 1 else people
     if book.get('isbn'):
         schema['isbn'] = book['isbn'][0]
     pages = book.get('pages') or book.get('pages_enb')
@@ -348,7 +353,7 @@ def authors_index(books, language, ui, current):
     for book in books:
         authors = sequence(loc(book.get('author_index'), language))
         if not authors:
-            authors = [author_label(book, language, ui)]
+            authors = byline(book, language) or [ui['collective']]
         for author in dict.fromkeys(authors):
             index[author].append(book)
     groups = []
@@ -441,6 +446,11 @@ def validate(books, settings):
         ident = book['id']
         if not EDITION_ID.fullmatch(ident) or not book.get('title') or not isinstance(book.get('year'), int):
             raise ValueError(f'Invalid edition: {ident}')
+        if book.get('author'):
+            for language in LANGUAGES:
+                names = byline(book, language)
+                if not names or any(not isinstance(n, str) or not n.strip() for n in names) or len(names) != len(set(names)):
+                    raise ValueError(f'Invalid author byline on {ident} ({language})')
         for alias in book.get('legacy_ids', []):
             if not EDITION_ID.fullmatch(alias) or alias in ids or alias in aliases:
                 raise ValueError(f'Invalid or conflicting redirect from {alias} to {ident}')

@@ -6,6 +6,8 @@ The master catalogue is in [_catalogue/books.json](_catalogue/books.json). One r
 
 An edition can list former catalogue IDs in `legacy_ids`. Their URLs redirect to its current page in the same language and are excluded from the catalogue counts and sitemap.
 
+The `author` field holds each language’s display name, or an ordered list for a joint work. Edition pages, catalogue listings, the author index and structured metadata all use this byline. An explicit `author_index` can group editions published under different names. Search includes the language variants and any recorded aliases.
+
 To rebuild the catalogue with Python 3 and Pillow installed, run:
 
 ```sh

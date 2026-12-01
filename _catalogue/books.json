@@ -9,17 +9,6 @@
       "et": "Leho Rubis",
       "en": "Leho Rubis"
     },
-    "author_index": {
-      "ru": [
-        "Leho Rubis (Лехо Рубис)"
-      ],
-      "et": [
-        "Leho Rubis"
-      ],
-      "en": [
-        "Leho Rubis"
-      ]
-    },
     "imprint": "Kite",
     "series": null,
     "subtitle": "Poetic Inner Landscapes",
@@ -97,9 +86,9 @@
           "en": "Texts"
         },
         "name": {
-          "ru": "Ян Каус, Игорь Котюх, Лехо Рубис",
-          "et": "Jan Kaus, Igor Kotjuh, Leho Rubis",
-          "en": "Jan Kaus, Igor Kotjuh, Leho Rubis"
+          "ru": "Ян Каус · Игорь Котюх · Лехо Рубис",
+          "et": "Jan Kaus · Igor Kotjuh · Leho Rubis",
+          "en": "Jan Kaus · Igor Kotjuh · Leho Rubis"
         }
       },
       {
@@ -155,22 +144,6 @@
       "alternateName": "Poetic Inner Landscapes",
       "sameAs": "https://www.ester.ee/record=b5741616~S1*est"
     },
-    "schema_people": {
-      "author": {
-        "ru": {
-          "@type": "Person",
-          "name": "Лехо Рубис"
-        },
-        "et": {
-          "@type": "Person",
-          "name": "Leho Rubis"
-        },
-        "en": {
-          "@type": "Person",
-          "name": "Leho Rubis"
-        }
-      }
-    },
     "aliases": [
       "Poetic Inner Landscapes"
     ],
@@ -182,15 +155,22 @@
     "title_language": "ru",
     "type": "collection",
     "author": {
-      "ru": "Эйвинн Рангей · Индрек Хирв · Тыну Ыннепалу",
-      "et": "Øyvind Rangøy · Indrek Hirv · Tõnu Õnnepalu",
-      "en": "Øyvind Rangøy · Indrek Hirv · Tõnu Õnnepalu"
+      "ru": [
+        "Эйвинн Рангей",
+        "Индрек Хирв",
+        "Тыну Ыннепалу"
+      ],
+      "et": [
+        "Øyvind Rangøy",
+        "Indrek Hirv",
+        "Tõnu Õnnepalu"
+      ],
+      "en": [
+        "Øyvind Rangøy",
+        "Indrek Hirv",
+        "Tõnu Õnnepalu"
+      ]
     },
-    "author_index": [
-      "Indrek Hirv",
-      "Tõnu Õnnepalu",
-      "Øyvind Rangøy"
-    ],
     "imprint": "Kite",
     "series": "skulskaja",
     "isbn": [
@@ -269,7 +249,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Jelena Skulskaja"
+        "name": {
+          "ru": "Елена Скульская",
+          "et": "Jelena Skulskaja",
+          "en": "Jelena Skulskaja"
+        }
       },
       {
         "role": {
@@ -277,7 +261,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Igor Kotjuh"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -285,7 +273,11 @@
           "et": "Eessõna",
           "en": "Foreword"
         },
-        "name": "Jelena Skulskaja"
+        "name": {
+          "ru": "Елена Скульская",
+          "et": "Jelena Skulskaja",
+          "en": "Jelena Skulskaja"
+        }
       },
       {
         "role": {
@@ -293,7 +285,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Liisa Murdvee"
+        "name": {
+          "ru": "Лийса Мария Мурдвеэ",
+          "et": "Liisa Maria Murdvee",
+          "en": "Liisa Maria Murdvee"
+        }
       }
     ],
     "bibliographic_credits": "Skulskaja, Jelena (1950-) [tõlkija]; Skulskaja, Jelena (1950-) [eessõna autor]; Murdvee, Liisa (1980-) [kujundaja]; Kotjuh, Igor (1978-) [toimetaja]; Rangøy, Øyvind (1979-): \"Luuletused\"; Hirv, Indrek (1956-): \"Luuletused\"; Õnnepalu, Tõnu (1962-): \"Luuletused\"",
@@ -326,52 +322,6 @@
         "b56693333"
       ]
     },
-    "schema_people": {
-      "author": {
-        "ru": [
-          {
-            "@type": "Person",
-            "name": "Эйвинн Рангей"
-          },
-          {
-            "@type": "Person",
-            "name": "Индрек Хирв"
-          },
-          {
-            "@type": "Person",
-            "name": "Тыну Ыннепалу"
-          }
-        ],
-        "et": [
-          {
-            "@type": "Person",
-            "name": "Øyvind Rangøy"
-          },
-          {
-            "@type": "Person",
-            "name": "Indrek Hirv"
-          },
-          {
-            "@type": "Person",
-            "name": "Tõnu Õnnepalu"
-          }
-        ],
-        "en": [
-          {
-            "@type": "Person",
-            "name": "Øyvind Rangøy"
-          },
-          {
-            "@type": "Person",
-            "name": "Indrek Hirv"
-          },
-          {
-            "@type": "Person",
-            "name": "Tõnu Õnnepalu"
-          }
-        ]
-      }
-    },
     "printer": "Pakett",
     "printing_place": {
       "ru": "Таллинн",
@@ -386,10 +336,11 @@
     "title": "Аркадия",
     "title_language": "ru",
     "type": "book",
-    "author": "Igor Kotjuh",
-    "author_index": [
-      "Igor Kotjuh"
-    ],
+    "author": {
+      "ru": "Игорь Котюх",
+      "et": "Igor Kotjuh",
+      "en": "Igor Kotjuh"
+    },
     "imprint": "Kite",
     "series": null,
     "subtitle": "стихи",
@@ -440,7 +391,11 @@
       },
       {
         "url": "https://igorkotjuh.com/raamatud/",
-        "label": "Igor Kotjuh"
+        "label": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       }
     ],
     "sources": [
@@ -476,11 +431,27 @@
     "credits": [
       {
         "role": {
-          "ru": "Перевод",
-          "et": "Tõlge",
-          "en": "Translation"
+          "ru": "Стихи",
+          "et": "Luuletused",
+          "en": "Poems"
         },
-        "name": "Birgit Itse"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
+      },
+      {
+        "role": {
+          "ru": "Фотографии и фото на обложке",
+          "et": "Fotod ja kaanefoto",
+          "en": "Photographs and cover photograph"
+        },
+        "name": {
+          "ru": "Дмитрий Котюх",
+          "et": "Dmitri Kotjuh",
+          "en": "Dmitri Kotjuh"
+        }
       },
       {
         "role": {
@@ -488,47 +459,71 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Irina Meljakova · Ирина Мелякова"
+        "name": {
+          "ru": "Ирина Мелякова",
+          "et": "Irina Meljakova",
+          "en": "Irina Meljakova"
+        }
       },
       {
         "role": {
-          "ru": "Оформление и дизайн",
-          "et": "Kujundus",
-          "en": "Design"
+          "ru": "Художественная редактура",
+          "et": "Kunstiline toimetamine",
+          "en": "Art editing"
         },
-        "name": "Dmitri Kotjuh · Dmitri Makonnen · Liisa Murdvee · Дмитрий Маконнен"
+        "name": {
+          "ru": "Дмитрий Котюх",
+          "et": "Dmitri Kotjuh",
+          "en": "Dmitri Kotjuh"
+        }
       },
       {
         "role": {
-          "ru": "Верстка",
-          "et": "Küljendus",
-          "en": "Layout"
+          "ru": "Оформление обложки",
+          "et": "Kaanekujundus",
+          "en": "Cover design"
         },
-        "name": "Лийса Мария Мурдвеэ"
+        "name": {
+          "ru": "Дмитрий Маконнен",
+          "et": "Dmitri Makonnen",
+          "en": "Dmitri Makonnen"
+        }
       },
       {
         "role": {
-          "ru": "Фотографии",
-          "et": "Fotod",
-          "en": "Photography"
+          "ru": "Макет и верстка",
+          "et": "Sisukujundus ja küljendus",
+          "en": "Interior design and layout"
         },
-        "name": "Dmitri Kotjuh · Дмитрий Котюх"
+        "name": {
+          "ru": "Лийса Мария Мурдвеэ",
+          "et": "Liisa Maria Murdvee",
+          "en": "Liisa Maria Murdvee"
+        }
       },
       {
         "role": {
-          "ru": "Текст",
-          "et": "Tekst",
-          "en": "Text"
+          "ru": "Подписи к фотографиям (с. 135–153 и 199–221)",
+          "et": "Fotoallkirjad (lk 135–153 ja 199–221)",
+          "en": "Photo captions (pp. 135–153 and 199–221)"
         },
-        "name": "Birgit Itse"
+        "name": {
+          "ru": "Биргит Итсе",
+          "et": "Birgit Itse",
+          "en": "Birgit Itse"
+        }
       },
       {
         "role": {
-          "ru": "Другие участники",
-          "et": "Muud osalejad",
-          "en": "Other contributors"
+          "ru": "Перевод подписей с эстонского",
+          "et": "Fotoallkirjade tõlge eesti keelest",
+          "en": "Translation of photo captions from Estonian"
         },
-        "name": "Художественный редактор: Дмитрий Котюх"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       }
     ],
     "bibliographic_credits": "Kotjuh, Dmitri (1982-) [fotograaf]; Kotjuh, Dmitri (1982-) [kujundaja]; Makonnen, Dmitri (1978-) [kujundaja]; Murdvee, Liisa (1980-) [kujundaja]; Meljakova, Irina (1980-) [toimetaja]; Itse, Birgit (1981-) [tõlkija]; Itse, Birgit (1981-) [teksti autor]",
@@ -588,12 +583,6 @@
         ]
       }
     ],
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Igor Kotjuh"
-      }
-    },
     "printer": "Alfapress",
     "printing_place": {
       "ru": "Таллинн",
@@ -611,7 +600,26 @@
       "et": "Raamatu ilmumisandmetes on 240 lehekülge. Kordustiraaž ilmus 2025. aastal.",
       "en": "The colophon gives 240 pages. The book was reprinted in 2025."
     },
-    "ester_physical_description": "197 lehekülge, 32 nummerdamata lehekülge : illustratsioonid, fotod ; 22 cm"
+    "ester_physical_description": "197 lehekülge, 32 nummerdamata lehekülge : illustratsioonid, fotod ; 22 cm",
+    "aliases": [
+      "Igor Kotyukh"
+    ],
+    "schema_people": {
+      "editor": {
+        "ru": {
+          "@type": "Person",
+          "name": "Ирина Мелякова"
+        },
+        "et": {
+          "@type": "Person",
+          "name": "Irina Meljakova"
+        },
+        "en": {
+          "@type": "Person",
+          "name": "Irina Meljakova"
+        }
+      }
+    }
   },
   {
     "id": "b56693333",
@@ -619,15 +627,22 @@
     "title_language": "ru",
     "type": "collection",
     "author": {
-      "ru": "Кристийна Эхин · Хассо Крулль · Мехис Хейнсаар",
-      "et": "Kristiina Ehin · Hasso Krull · Mehis Heinsaar",
-      "en": "Kristiina Ehin · Hasso Krull · Mehis Heinsaar"
+      "ru": [
+        "Кристийна Эхин",
+        "Хассо Крулль",
+        "Мехис Хейнсаар"
+      ],
+      "et": [
+        "Kristiina Ehin",
+        "Hasso Krull",
+        "Mehis Heinsaar"
+      ],
+      "en": [
+        "Kristiina Ehin",
+        "Hasso Krull",
+        "Mehis Heinsaar"
+      ]
     },
-    "author_index": [
-      "Hasso Krull",
-      "Kristiina Ehin",
-      "Mehis Heinsaar"
-    ],
     "imprint": "Kite",
     "series": "skulskaja",
     "isbn": [
@@ -702,7 +717,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Jelena Skulskaja"
+        "name": {
+          "ru": "Елена Скульская",
+          "et": "Jelena Skulskaja",
+          "en": "Jelena Skulskaja"
+        }
       },
       {
         "role": {
@@ -710,7 +729,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Igor Kotjuh"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -718,7 +741,11 @@
           "et": "Eessõna",
           "en": "Foreword"
         },
-        "name": "Jelena Skulskaja"
+        "name": {
+          "ru": "Елена Скульская",
+          "et": "Jelena Skulskaja",
+          "en": "Jelena Skulskaja"
+        }
       },
       {
         "role": {
@@ -726,7 +753,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Liisa Murdvee"
+        "name": {
+          "ru": "Лийса Мария Мурдвеэ",
+          "et": "Liisa Maria Murdvee",
+          "en": "Liisa Maria Murdvee"
+        }
       }
     ],
     "bibliographic_credits": "Skulskaja, Jelena (1950-) [tõlkija]; Skulskaja, Jelena (1950-) [eessõna autor]; Murdvee, Liisa (1980-) [kujundaja]; Kotjuh, Igor (1978-) [toimetaja]; Ehin, Kristiina (1977-): \"Luuletused\"; Krull, Hasso (1964-): \"Luuletused\"; Heinsaar, Mehis (1973-): \"Luuletused\"",
@@ -759,52 +790,6 @@
         "b57392407"
       ]
     },
-    "schema_people": {
-      "author": {
-        "ru": [
-          {
-            "@type": "Person",
-            "name": "Кристийна Эхин"
-          },
-          {
-            "@type": "Person",
-            "name": "Хассо Крулль"
-          },
-          {
-            "@type": "Person",
-            "name": "Мехис Хейнсаар"
-          }
-        ],
-        "et": [
-          {
-            "@type": "Person",
-            "name": "Kristiina Ehin"
-          },
-          {
-            "@type": "Person",
-            "name": "Hasso Krull"
-          },
-          {
-            "@type": "Person",
-            "name": "Mehis Heinsaar"
-          }
-        ],
-        "en": [
-          {
-            "@type": "Person",
-            "name": "Kristiina Ehin"
-          },
-          {
-            "@type": "Person",
-            "name": "Hasso Krull"
-          },
-          {
-            "@type": "Person",
-            "name": "Mehis Heinsaar"
-          }
-        ]
-      }
-    },
     "printer": "Pakett",
     "printing_place": {
       "ru": "Таллинн",
@@ -820,15 +805,22 @@
     "title_language": "ru",
     "type": "collection",
     "author": {
-      "ru": "Трийн Пая · Кристьян Хальяк · Андрус Касемаа",
-      "et": "Triin Paja · Kristjan Haljak · Andrus Kasemaa",
-      "en": "Triin Paja · Kristjan Haljak · Andrus Kasemaa"
+      "ru": [
+        "Трийн Пая",
+        "Кристьян Хальяк",
+        "Андрус Касемаа"
+      ],
+      "et": [
+        "Triin Paja",
+        "Kristjan Haljak",
+        "Andrus Kasemaa"
+      ],
+      "en": [
+        "Triin Paja",
+        "Kristjan Haljak",
+        "Andrus Kasemaa"
+      ]
     },
-    "author_index": [
-      "Andrus Kasemaa",
-      "Kristjan Haljak",
-      "Triin Paja"
-    ],
     "imprint": "Kite",
     "series": "skulskaja",
     "isbn": [
@@ -903,7 +895,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Jelena Skulskaja"
+        "name": {
+          "ru": "Елена Скульская",
+          "et": "Jelena Skulskaja",
+          "en": "Jelena Skulskaja"
+        }
       },
       {
         "role": {
@@ -911,7 +907,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Igor Kotjuh"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -919,7 +919,11 @@
           "et": "Eessõna",
           "en": "Foreword"
         },
-        "name": "Jelena Skulskaja"
+        "name": {
+          "ru": "Елена Скульская",
+          "et": "Jelena Skulskaja",
+          "en": "Jelena Skulskaja"
+        }
       },
       {
         "role": {
@@ -927,7 +931,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Liisa Murdvee"
+        "name": {
+          "ru": "Лийса Мария Мурдвеэ",
+          "et": "Liisa Maria Murdvee",
+          "en": "Liisa Maria Murdvee"
+        }
       }
     ],
     "bibliographic_credits": "Skulskaja, Jelena (1950-) [tõlkija]; Skulskaja, Jelena (1950-) [eessõna autor]; Murdvee, Liisa (1980-) [kujundaja]; Kotjuh, Igor (1978-) [toimetaja]; Paja, Triin (1990-): \"Luuletused\"; Haljak, Kristjan (1990-): \"Luuletused\"; Kasemaa, Andrus (1984-): \"Luuletused\"",
@@ -960,52 +968,6 @@
         "b57392407"
       ]
     },
-    "schema_people": {
-      "author": {
-        "ru": [
-          {
-            "@type": "Person",
-            "name": "Трийн Пая"
-          },
-          {
-            "@type": "Person",
-            "name": "Кристьян Хальяк"
-          },
-          {
-            "@type": "Person",
-            "name": "Андрус Касемаа"
-          }
-        ],
-        "et": [
-          {
-            "@type": "Person",
-            "name": "Triin Paja"
-          },
-          {
-            "@type": "Person",
-            "name": "Kristjan Haljak"
-          },
-          {
-            "@type": "Person",
-            "name": "Andrus Kasemaa"
-          }
-        ],
-        "en": [
-          {
-            "@type": "Person",
-            "name": "Triin Paja"
-          },
-          {
-            "@type": "Person",
-            "name": "Kristjan Haljak"
-          },
-          {
-            "@type": "Person",
-            "name": "Andrus Kasemaa"
-          }
-        ]
-      }
-    },
     "printer": "Pakett",
     "printing_place": {
       "ru": "Таллинн",
@@ -1021,10 +983,11 @@
     "title": "Sireenid ja sähvatused",
     "title_language": "et",
     "type": "book",
-    "author": "Igor Kotjuh",
-    "author_index": [
-      "Igor Kotjuh"
-    ],
+    "author": {
+      "ru": "Игорь Котюх",
+      "et": "Igor Kotjuh",
+      "en": "Igor Kotjuh"
+    },
     "imprint": "Kite",
     "series": null,
     "isbn": [
@@ -1067,7 +1030,11 @@
       },
       {
         "url": "https://igorkotjuh.com/raamatud/",
-        "label": "Igor Kotjuh"
+        "label": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       }
     ],
     "sources": [
@@ -1107,7 +1074,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Igor Kotjuh · Katrin Väli · Anna Verschik · Sulev Iva"
+        "name": {
+          "ru": "Игорь Котюх · Катрин Вяли · Анна Вершик · Сулев Ива",
+          "et": "Igor Kotjuh · Katrin Väli · Anna Verschik · Sulev Iva",
+          "en": "Igor Kotjuh · Katrin Väli · Anna Verschik · Sulev Iva"
+        }
       },
       {
         "role": {
@@ -1115,7 +1086,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Aare Pilv"
+        "name": {
+          "ru": "Ааре Пильв",
+          "et": "Aare Pilv",
+          "en": "Aare Pilv"
+        }
       },
       {
         "role": {
@@ -1123,7 +1098,11 @@
           "et": "Järelsõna",
           "en": "Afterword"
         },
-        "name": "Aija Sakova"
+        "name": {
+          "ru": "Айя Сакова",
+          "et": "Aija Sakova",
+          "en": "Aija Sakova"
+        }
       },
       {
         "role": {
@@ -1131,7 +1110,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Liisa Murdvee"
+        "name": {
+          "ru": "Лийса Мария Мурдвеэ",
+          "et": "Liisa Maria Murdvee",
+          "en": "Liisa Maria Murdvee"
+        }
       },
       {
         "role": {
@@ -1139,7 +1122,11 @@
           "et": "Küljendus",
           "en": "Layout"
         },
-        "name": "Liisa Maria Murdvee"
+        "name": {
+          "ru": "Лийса Мария Мурдвеэ",
+          "et": "Liisa Maria Murdvee",
+          "en": "Liisa Maria Murdvee"
+        }
       }
     ],
     "bibliographic_credits": "Kotjuh, Igor (1978-) [tõlkija]; Murdvee, Liisa (1980-) [kujundaja]; Pilv, Aare (1976-) [toimetaja]; Väli, Katrin (1956-) [tõlkija]; Verschik, Anna (1968-) [tõlkija]; Iva, Sulev (1969-) [tõlkija]; Sakova, Aija (1980-) [järelsõna autor]",
@@ -1257,19 +1244,16 @@
         ]
       }
     ],
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Igor Kotjuh"
-      }
-    },
     "printer": "Trükiviis",
     "printing_place": {
       "ru": "Таллинн",
       "et": "Tallinn",
       "en": "Tallinn"
     },
-    "ester_physical_description": "144 lehekülge : illustratsioonid ; 21 cm"
+    "ester_physical_description": "144 lehekülge : illustratsioonid ; 21 cm",
+    "aliases": [
+      "Igor Kotyukh"
+    ]
   },
   {
     "id": "b54916902",
@@ -1277,15 +1261,22 @@
     "title_language": "ru",
     "type": "collection",
     "author": {
-      "ru": "Тоомас Лийв · Калев Кескюла · Александер Сууман",
-      "et": "Toomas Liiv · Kalev Kesküla · Aleksander Suuman",
-      "en": "Toomas Liiv · Kalev Kesküla · Aleksander Suuman"
+      "ru": [
+        "Тоомас Лийв",
+        "Калев Кескюла",
+        "Александер Сууман"
+      ],
+      "et": [
+        "Toomas Liiv",
+        "Kalev Kesküla",
+        "Aleksander Suuman"
+      ],
+      "en": [
+        "Toomas Liiv",
+        "Kalev Kesküla",
+        "Aleksander Suuman"
+      ]
     },
-    "author_index": [
-      "Aleksander Suuman",
-      "Kalev Kesküla",
-      "Toomas Liiv"
-    ],
     "imprint": "Kite",
     "series": "skulskaja",
     "subtitle": "стихи",
@@ -1377,7 +1368,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Jelena Skulskaja"
+        "name": {
+          "ru": "Елена Скульская",
+          "et": "Jelena Skulskaja",
+          "en": "Jelena Skulskaja"
+        }
       },
       {
         "role": {
@@ -1385,7 +1380,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Igor Kotjuh"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -1393,7 +1392,11 @@
           "et": "Eessõna",
           "en": "Foreword"
         },
-        "name": "Jelena Skulskaja"
+        "name": {
+          "ru": "Елена Скульская",
+          "et": "Jelena Skulskaja",
+          "en": "Jelena Skulskaja"
+        }
       },
       {
         "role": {
@@ -1401,7 +1404,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Liisa Murdvee"
+        "name": {
+          "ru": "Лийса Мария Мурдвеэ",
+          "et": "Liisa Maria Murdvee",
+          "en": "Liisa Maria Murdvee"
+        }
       }
     ],
     "bibliographic_credits": "Skulskaja, Jelena (1950-) [tõlkija]; Skulskaja, Jelena (1950-) [eessõna autor]; Murdvee, Liisa (1980-) [kujundaja]; Kotjuh, Igor (1978-) [toimetaja]; Liiv, Toomas (1946-2009): \"Luuletused\"; Kesküla, Kalev (1959-2010): \"Luuletused\"; Suuman, Aleksander (1927-2003): \"Luuletused\"",
@@ -1434,52 +1441,6 @@
         "b57392407"
       ]
     },
-    "schema_people": {
-      "author": {
-        "ru": [
-          {
-            "@type": "Person",
-            "name": "Тоомас Лийв"
-          },
-          {
-            "@type": "Person",
-            "name": "Калев Кескюла"
-          },
-          {
-            "@type": "Person",
-            "name": "Александер Сууман"
-          }
-        ],
-        "et": [
-          {
-            "@type": "Person",
-            "name": "Toomas Liiv"
-          },
-          {
-            "@type": "Person",
-            "name": "Kalev Kesküla"
-          },
-          {
-            "@type": "Person",
-            "name": "Aleksander Suuman"
-          }
-        ],
-        "en": [
-          {
-            "@type": "Person",
-            "name": "Toomas Liiv"
-          },
-          {
-            "@type": "Person",
-            "name": "Kalev Kesküla"
-          },
-          {
-            "@type": "Person",
-            "name": "Aleksander Suuman"
-          }
-        ]
-      }
-    },
     "printer": "Pakett",
     "printing_place": {
       "ru": "Таллинн",
@@ -1495,10 +1456,11 @@
     "title": "Отпечаток крылатого пальца",
     "title_language": "ru",
     "type": "book",
-    "author": "Ян Каплинский",
-    "author_index": [
-      "Jaan Kaplinski / Ян Каплинский"
-    ],
+    "author": {
+      "ru": "Ян Каплинский",
+      "et": "Jaan Kaplinski",
+      "en": "Jaan Kaplinski"
+    },
     "imprint": "Kite",
     "series": null,
     "isbn": [
@@ -1577,7 +1539,11 @@
           "et": "Eessõna",
           "en": "Foreword"
         },
-        "name": "Игорь Вишневецкий"
+        "name": {
+          "ru": "Игорь Вишневецкий",
+          "et": "Igor Vishnevetsky",
+          "en": "Igor Vishnevetsky"
+        }
       }
     ],
     "related": {
@@ -1591,13 +1557,10 @@
         "b30857028"
       ]
     },
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Ян Каплинский"
-      }
-    },
-    "ester_physical_description": "82 lehekülge ; 21 cm"
+    "ester_physical_description": "82 lehekülge ; 21 cm",
+    "aliases": [
+      "Янъ Каплинскій"
+    ]
   },
   {
     "id": "b54113945",
@@ -1605,15 +1568,22 @@
     "title_language": "ru",
     "type": "collection",
     "author": {
-      "ru": "Трийн Соометс · Карл Мартин Синиярв · Вероника Кивисилла",
-      "et": "Triin Soomets · Karl Martin Sinijärv · Veronika Kivisilla",
-      "en": "Triin Soomets · Karl Martin Sinijärv · Veronika Kivisilla"
+      "ru": [
+        "Трийн Соометс",
+        "Карл Мартин Синиярв",
+        "Вероника Кивисилла"
+      ],
+      "et": [
+        "Triin Soomets",
+        "Karl Martin Sinijärv",
+        "Veronika Kivisilla"
+      ],
+      "en": [
+        "Triin Soomets",
+        "Karl Martin Sinijärv",
+        "Veronika Kivisilla"
+      ]
     },
-    "author_index": [
-      "Karl Martin Sinijärv",
-      "Triin Soomets",
-      "Veronika Kivisilla"
-    ],
     "imprint": "Kite",
     "series": "skulskaja",
     "isbn": [
@@ -1702,7 +1672,11 @@
           "et": "Autorid",
           "en": "Authors"
         },
-        "name": "Veronika Kivisilla · Karl Martin Sinijärv"
+        "name": {
+          "ru": "Вероника Кивисилла · Карл Мартин Синиярв",
+          "et": "Veronika Kivisilla · Karl Martin Sinijärv",
+          "en": "Veronika Kivisilla · Karl Martin Sinijärv"
+        }
       },
       {
         "role": {
@@ -1710,7 +1684,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Jelena Skulskaja"
+        "name": {
+          "ru": "Елена Скульская",
+          "et": "Jelena Skulskaja",
+          "en": "Jelena Skulskaja"
+        }
       },
       {
         "role": {
@@ -1718,7 +1696,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Igor Kotjuh"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -1726,7 +1708,11 @@
           "et": "Eessõna",
           "en": "Foreword"
         },
-        "name": "Jelena Skulskaja"
+        "name": {
+          "ru": "Елена Скульская",
+          "et": "Jelena Skulskaja",
+          "en": "Jelena Skulskaja"
+        }
       },
       {
         "role": {
@@ -1734,7 +1720,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Liisa Murdvee"
+        "name": {
+          "ru": "Лийса Мария Мурдвеэ",
+          "et": "Liisa Maria Murdvee",
+          "en": "Liisa Maria Murdvee"
+        }
       }
     ],
     "bibliographic_credits": "Kivisilla, Veronika (1978-) [autor]; Skulskaja, Jelena (1950-) [tõlkija]; Kotjuh, Igor (1978-) [toimetaja]; Sinijärv, Karl Martin (1971-) [autor]; Skulskaja, Jelena (1950-) [eessõna autor]; Murdvee, Liisa (1980-) [kujundaja]",
@@ -1752,52 +1742,6 @@
         "b57392407"
       ]
     },
-    "schema_people": {
-      "author": {
-        "ru": [
-          {
-            "@type": "Person",
-            "name": "Трийн Соометс"
-          },
-          {
-            "@type": "Person",
-            "name": "Карл Мартин Синиярв"
-          },
-          {
-            "@type": "Person",
-            "name": "Вероника Кивисилла"
-          }
-        ],
-        "et": [
-          {
-            "@type": "Person",
-            "name": "Triin Soomets"
-          },
-          {
-            "@type": "Person",
-            "name": "Karl Martin Sinijärv"
-          },
-          {
-            "@type": "Person",
-            "name": "Veronika Kivisilla"
-          }
-        ],
-        "en": [
-          {
-            "@type": "Person",
-            "name": "Triin Soomets"
-          },
-          {
-            "@type": "Person",
-            "name": "Karl Martin Sinijärv"
-          },
-          {
-            "@type": "Person",
-            "name": "Veronika Kivisilla"
-          }
-        ]
-      }
-    },
     "ester_physical_description": "132, [6] lk. ; 18 cm",
     "pages_ester": "132, [6]",
     "series_no": 2
@@ -1807,10 +1751,11 @@
     "title": "За другими реками",
     "title_language": "ru",
     "type": "book",
-    "author": "Jaan Kaplinski",
-    "author_index": [
-      "Jaan Kaplinski / Ян Каплинский"
-    ],
+    "author": {
+      "ru": "Ян Каплинский",
+      "et": "Jaan Kaplinski",
+      "en": "Jaan Kaplinski"
+    },
     "imprint": "Kite",
     "series": null,
     "isbn": [
@@ -1891,7 +1836,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Sergei Zavjalov · Igor Kotjuh"
+        "name": {
+          "ru": "Сергей Завьялов · Игорь Котюх",
+          "et": "Sergei Zavjalov · Igor Kotjuh",
+          "en": "Sergei Zavjalov · Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -1899,7 +1848,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Liisa Murdvee"
+        "name": {
+          "ru": "Лийса Мария Мурдвеэ",
+          "et": "Liisa Maria Murdvee",
+          "en": "Liisa Maria Murdvee"
+        }
       },
       {
         "role": {
@@ -1907,28 +1860,30 @@
           "et": "Fotod",
           "en": "Photography"
         },
-        "name": "Liisa Murdvee · Dmitri Kotjuh"
+        "name": {
+          "ru": "Лийса Мария Мурдвеэ · Дмитрий Котюх",
+          "et": "Liisa Maria Murdvee · Dmitri Kotjuh",
+          "en": "Liisa Maria Murdvee · Dmitri Kotjuh"
+        }
       }
     ],
     "bibliographic_credits": "Zavjalov, Sergei (1958-) [toimetaja]; Kotjuh, Igor (1978-) [toimetaja]; Murdvee, Liisa (1980-) [kujundaja]; Murdvee, Liisa (1980-) [fotograaf]; Kotjuh, Dmitri (1982-) [fotograaf]",
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Jaan Kaplinski"
-      }
-    },
     "ester_physical_description": "46, [2] lk. : ill. ; 21 cm",
-    "pages_ester": "46, [2]"
+    "pages_ester": "46, [2]",
+    "aliases": [
+      "Янъ Каплинскій"
+    ]
   },
   {
     "id": "b54620302",
     "title": "Ночью все кошки",
     "title_language": "ru",
     "type": "book",
-    "author": "P. I Filimonov",
-    "author_index": [
-      "P. I Filimonov"
-    ],
+    "author": {
+      "ru": "П. И. Филимонов",
+      "et": "P. I. Filimonov",
+      "en": "P. I. Filimonov"
+    },
     "imprint": "Kite",
     "series": null,
     "isbn": [
@@ -2003,7 +1958,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Igor Kotjuh"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -2011,7 +1970,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Liisa Murdvee"
+        "name": {
+          "ru": "Лийса Мария Мурдвеэ",
+          "et": "Liisa Maria Murdvee",
+          "en": "Liisa Maria Murdvee"
+        }
       }
     ],
     "bibliographic_credits": "Murdvee, Liisa (1980-) [kujundaja]; Kotjuh, Igor (1978-) [toimetaja]",
@@ -2029,23 +1992,22 @@
         "b44942825"
       ]
     },
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "P. I Filimonov"
-      }
-    },
-    "ester_physical_description": "100 lehekülge ; 21 cm"
+    "ester_physical_description": "100 lehekülge ; 21 cm",
+    "aliases": [
+      "П.И.Филимонов",
+      "P. I Filimonov"
+    ]
   },
   {
     "id": "b53925373",
     "title": "The isolation tapes",
     "title_language": "ru",
     "type": "book",
-    "author": "Igor Kotjuh",
-    "author_index": [
-      "Igor Kotjuh"
-    ],
+    "author": {
+      "ru": "Игорь Котюх",
+      "et": "Igor Kotjuh",
+      "en": "Igor Kotjuh"
+    },
     "imprint": "Kite",
     "series": null,
     "subtitle": "стихотворения и заметки",
@@ -2123,35 +2085,63 @@
     "credits": [
       {
         "role": {
-          "ru": "Авторы",
-          "et": "Autorid",
-          "en": "Authors"
+          "ru": "Текст и фотографии",
+          "et": "Tekst ja fotod",
+          "en": "Text and photographs"
         },
-        "name": "Mart Kangur · Andri Ljubka · Contra"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
-          "ru": "Редактура",
-          "et": "Toimetamine",
-          "en": "Editing"
+          "ru": "Авторы отдельных текстов",
+          "et": "Kaastööde autorid",
+          "en": "Contributing writers"
         },
-        "name": "Татьяна Лавриненко"
+        "name": {
+          "ru": "Март Кангур · Контра · Андрей Любка",
+          "et": "Mart Kangur · Contra · Andri Ljubka",
+          "en": "Mart Kangur · Contra · Andriy Lyubka"
+        }
       },
       {
         "role": {
-          "ru": "Оформление и дизайн",
-          "et": "Kujundus",
-          "en": "Design"
+          "ru": "Макет",
+          "et": "Makett",
+          "en": "Layout"
         },
-        "name": "Dmitri Kotjuh"
+        "name": {
+          "ru": "Лийса Мария Мурдвеэ",
+          "et": "Liisa Maria Murdvee",
+          "en": "Liisa Maria Murdvee"
+        }
       },
       {
         "role": {
-          "ru": "Фотографии",
-          "et": "Fotod",
-          "en": "Photography"
+          "ru": "Редактор",
+          "et": "Toimetaja",
+          "en": "Editor"
         },
-        "name": "Igor Kotjuh"
+        "name": {
+          "ru": "Татьяна Лавриненко",
+          "et": "Татьяна Лавриненко",
+          "en": "Татьяна Лавриненко"
+        }
+      },
+      {
+        "role": {
+          "ru": "Художественный редактор",
+          "et": "Kunstiline toimetaja",
+          "en": "Art editor"
+        },
+        "name": {
+          "ru": "Дмитрий Котюх",
+          "et": "Dmitri Kotjuh",
+          "en": "Dmitri Kotjuh"
+        }
       }
     ],
     "bibliographic_credits": "Kotjuh, Dmitri (1982-) [kujundaja]; Kotjuh, Igor (1978-) [fotograaf]; Kangur, Mart (1971-) [autor]; Ljubka, Andri (1987-) [autor]; Лавриненко, Татьяна [toimetaja]; Contra (1974-) [autor]",
@@ -2211,14 +2201,11 @@
         ]
       }
     ],
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Igor Kotjuh"
-      }
-    },
     "ester_physical_description": "80, [12] lk. : ill. ; 12 cm",
-    "pages_ester": "80, [12]"
+    "pages_ester": "80, [12]",
+    "aliases": [
+      "Igor Kotyukh"
+    ]
   },
   {
     "id": "b53086181",
@@ -2226,15 +2213,22 @@
     "title_language": "ru",
     "type": "collection",
     "author": {
-      "ru": "Юку-Калле Райд · Маарья Кангро · Ян Каус",
-      "et": "Juku-Kalle Raid · Maarja Kangro · Jan Kaus",
-      "en": "Juku-Kalle Raid · Maarja Kangro · Jan Kaus"
+      "ru": [
+        "Юку-Калле Райд",
+        "Маарья Кангро",
+        "Ян Каус"
+      ],
+      "et": [
+        "Juku-Kalle Raid",
+        "Maarja Kangro",
+        "Jan Kaus"
+      ],
+      "en": [
+        "Juku-Kalle Raid",
+        "Maarja Kangro",
+        "Jan Kaus"
+      ]
     },
-    "author_index": [
-      "Jan Kaus",
-      "Juku-Kalle Raid",
-      "Maarja Kangro"
-    ],
     "imprint": "Kite",
     "series": "skulskaja",
     "isbn": [
@@ -2331,7 +2325,11 @@
           "et": "Autorid",
           "en": "Authors"
         },
-        "name": "Maarja Kangro · Jan Kaus"
+        "name": {
+          "ru": "Маарья Кангро · Ян Каус",
+          "et": "Maarja Kangro · Jan Kaus",
+          "en": "Maarja Kangro · Jan Kaus"
+        }
       },
       {
         "role": {
@@ -2339,7 +2337,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Jelena Skulskaja"
+        "name": {
+          "ru": "Елена Скульская",
+          "et": "Jelena Skulskaja",
+          "en": "Jelena Skulskaja"
+        }
       },
       {
         "role": {
@@ -2347,7 +2349,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Igor Kotjuh"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -2355,7 +2361,11 @@
           "et": "Eessõna",
           "en": "Foreword"
         },
-        "name": "Jelena Skulskaja"
+        "name": {
+          "ru": "Елена Скульская",
+          "et": "Jelena Skulskaja",
+          "en": "Jelena Skulskaja"
+        }
       },
       {
         "role": {
@@ -2363,7 +2373,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Liisa Murdvee"
+        "name": {
+          "ru": "Лийса Мария Мурдвеэ",
+          "et": "Liisa Maria Murdvee",
+          "en": "Liisa Maria Murdvee"
+        }
       }
     ],
     "bibliographic_credits": "Kangro, Maarja (1973-) [autor]; Kaus, Jan (1971-) [autor]; Skulskaja, Jelena (1950-) [tõlkija]; Skulskaja, Jelena (1950-) [eessõna autor]; Kotjuh, Igor (1978-) [toimetaja]; Murdvee, Liisa (1980-) [kujundaja]",
@@ -2381,52 +2395,6 @@
         "b57392407"
       ]
     },
-    "schema_people": {
-      "author": {
-        "ru": [
-          {
-            "@type": "Person",
-            "name": "Юку-Калле Райд"
-          },
-          {
-            "@type": "Person",
-            "name": "Маарья Кангро"
-          },
-          {
-            "@type": "Person",
-            "name": "Ян Каус"
-          }
-        ],
-        "et": [
-          {
-            "@type": "Person",
-            "name": "Juku-Kalle Raid"
-          },
-          {
-            "@type": "Person",
-            "name": "Maarja Kangro"
-          },
-          {
-            "@type": "Person",
-            "name": "Jan Kaus"
-          }
-        ],
-        "en": [
-          {
-            "@type": "Person",
-            "name": "Juku-Kalle Raid"
-          },
-          {
-            "@type": "Person",
-            "name": "Maarja Kangro"
-          },
-          {
-            "@type": "Person",
-            "name": "Jan Kaus"
-          }
-        ]
-      }
-    },
     "ester_physical_description": "145, [3] lk. ; 18 cm",
     "pages_ester": "145, [3]",
     "series_no": 1
@@ -2436,10 +2404,11 @@
     "title": "Olin imiku nutt varisenud keldris",
     "title_language": "et",
     "type": "book",
-    "author": "Knut Ødegård",
-    "author_index": [
-      "Knut Ødegård"
-    ],
+    "author": {
+      "ru": "Кнут Эдегорд",
+      "et": "Knut Ødegård",
+      "en": "Knut Ødegård"
+    },
     "imprint": "Kite",
     "series": null,
     "subtitle": "valitud luuletused = Eg var spedbarnsgråt i ein samanrasa kjellar",
@@ -2517,7 +2486,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Øyvind Rangøy"
+        "name": {
+          "ru": "Эйвинн Рангей",
+          "et": "Øyvind Rangøy",
+          "en": "Øyvind Rangøy"
+        }
       },
       {
         "role": {
@@ -2525,7 +2498,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Veronika Kivisilla"
+        "name": {
+          "ru": "Вероника Кивисилла",
+          "et": "Veronika Kivisilla",
+          "en": "Veronika Kivisilla"
+        }
       },
       {
         "role": {
@@ -2533,16 +2510,14 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Lilli-Krõõt Repnau"
+        "name": {
+          "ru": "Лили-Крыыт Репнау",
+          "et": "Lilli-Krõõt Repnau",
+          "en": "Lilli-Krõõt Repnau"
+        }
       }
     ],
     "bibliographic_credits": "Rangøy, Øyvind (1979-) [tõlkija]; Kivisilla, Veronika (1978-) [toimetaja]; Repnau, Lilli-Krõõt (1982-) [kujundaja]",
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Knut Ødegård"
-      }
-    },
     "ester_physical_description": "76 lk. ; 23 cm"
   },
   {
@@ -2550,10 +2525,11 @@
     "title": "Порошковые огнетушители",
     "title_language": "ru",
     "type": "book",
-    "author": "P. I Filimonov",
-    "author_index": [
-      "P. I Filimonov"
-    ],
+    "author": {
+      "ru": "П. И. Филимонов",
+      "et": "P. I. Filimonov",
+      "en": "P. I. Filimonov"
+    },
     "imprint": "Kite",
     "series": null,
     "subtitle": "стихи",
@@ -2639,7 +2615,11 @@
           "et": "Eessõna",
           "en": "Foreword"
         },
-        "name": "Иван Стариков"
+        "name": {
+          "ru": "Иван Стариков",
+          "et": "Ivan Starikov",
+          "en": "Ivan Starikov"
+        }
       },
       {
         "role": {
@@ -2647,7 +2627,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Liisa Murdvee"
+        "name": {
+          "ru": "Лийса Мария Мурдвеэ",
+          "et": "Liisa Maria Murdvee",
+          "en": "Liisa Maria Murdvee"
+        }
       }
     ],
     "bibliographic_credits": "Стариков, Иван [eessõna autor]; Murdvee, Liisa (1980-) [kujundaja]",
@@ -2736,24 +2720,23 @@
         ]
       }
     ],
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "P. I Filimonov"
-      }
-    },
     "ester_physical_description": "108, [3] lk. : ill. ; 16 cm.",
-    "pages_ester": "108, [3]"
+    "pages_ester": "108, [3]",
+    "aliases": [
+      "П.И.Филимонов",
+      "P. I Filimonov"
+    ]
   },
   {
     "id": "b46894512",
     "title": "Tagurpidi kuu",
     "title_language": "et",
     "type": "book",
-    "author": "Liina Tammiste",
-    "author_index": [
-      "Liina Tammiste"
-    ],
+    "author": {
+      "ru": "Лийна Таммисте",
+      "et": "Liina Tammiste",
+      "en": "Liina Tammiste"
+    },
     "imprint": "Kite",
     "series": null,
     "isbn": [
@@ -2790,7 +2773,11 @@
     "description_sources": [
       {
         "url": "https://kotjuh.livejournal.com/333966.html",
-        "label": "Igor Kotjuh"
+        "label": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       }
     ],
     "sources": [
@@ -2838,7 +2825,11 @@
           "et": "Koostaja",
           "en": "Compilation"
         },
-        "name": "Karl Martin Sinijärv"
+        "name": {
+          "ru": "Карл Мартин Синиярв",
+          "et": "Karl Martin Sinijärv",
+          "en": "Karl Martin Sinijärv"
+        }
       },
       {
         "role": {
@@ -2846,7 +2837,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Igor Kotjuh"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -2854,16 +2849,14 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Asko Künnap"
+        "name": {
+          "ru": "Аско Кюннап",
+          "et": "Asko Künnap",
+          "en": "Asko Künnap"
+        }
       }
     ],
     "bibliographic_credits": "Sinijärv, Karl Martin (1971-) [koostaja]; Kotjuh, Igor (1978-) [toimetaja]; Künnap, Asko (1971-) [kujundaja]",
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Liina Tammiste"
-      }
-    },
     "ester_physical_description": "147 lk. : 21 cm"
   },
   {
@@ -2875,17 +2868,6 @@
       "ru": "Андра Теэде",
       "et": "Andra Teede",
       "en": "Andra Teede"
-    },
-    "author_index": {
-      "ru": [
-        "Andra Teede (Андра Теэде)"
-      ],
-      "et": [
-        "Andra Teede"
-      ],
-      "en": [
-        "Andra Teede"
-      ]
     },
     "imprint": "Kite",
     "series": null,
@@ -3018,20 +3000,6 @@
       "sameAs": "https://www.ester.ee/record=b5558633~S1*est"
     },
     "schema_people": {
-      "author": {
-        "ru": {
-          "@type": "Person",
-          "name": "Андра Теэде"
-        },
-        "et": {
-          "@type": "Person",
-          "name": "Andra Teede"
-        },
-        "en": {
-          "@type": "Person",
-          "name": "Andra Teede"
-        }
-      },
       "translator": {
         "ru": {
           "@type": "Person",
@@ -3082,10 +3050,11 @@
     "title": "Естественно особенный случай",
     "title_language": "ru",
     "type": "book",
-    "author": "Igor Kotjuh",
-    "author_index": [
-      "Igor Kotjuh"
-    ],
+    "author": {
+      "ru": "Игорь Котюх",
+      "et": "Igor Kotjuh",
+      "en": "Igor Kotjuh"
+    },
     "imprint": "Kite",
     "series": null,
     "subtitle": "стихотворения в прозе",
@@ -3123,7 +3092,11 @@
     "description_sources": [
       {
         "url": "https://igorkotjuh.com/wp-content/uploads/2022/10/Estestvennolayout-print.pdf",
-        "label": "Igor Kotjuh"
+        "label": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       }
     ],
     "sources": [
@@ -3171,7 +3144,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Катерина Батракова"
+        "name": {
+          "ru": "Катерина Батракова",
+          "et": "Ekaterina Batrakova",
+          "en": "Ekaterina Batrakova"
+        }
       },
       {
         "role": {
@@ -3179,7 +3156,11 @@
           "et": "Järelsõna",
           "en": "Afterword"
         },
-        "name": "Елена Дорогавцева"
+        "name": {
+          "ru": "Елена Дорогавцева",
+          "et": "Jelena Dorogavtseva",
+          "en": "Jelena Dorogavtseva"
+        }
       },
       {
         "role": {
@@ -3187,7 +3168,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Михаил Букша"
+        "name": {
+          "ru": "Михаил Букша",
+          "et": "Mihhail Bukša",
+          "en": "Mihhail Bukša"
+        }
       }
     ],
     "bibliographic_credits": "Батракова, Катерина [toimetaja]; Дорогавцева, Елена (1977-) [järelsõna autor]; Букша, Михаил [kujundaja]",
@@ -3247,21 +3232,22 @@
         ]
       }
     ],
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Igor Kotjuh"
-      }
-    },
     "ester_physical_description": "86, [2] lk. ; 22 cm",
-    "pages_ester": "86, [2]"
+    "pages_ester": "86, [2]",
+    "aliases": [
+      "Igor Kotyukh"
+    ]
   },
   {
     "id": "b44956435",
     "title": "Orbita: Eesti keeles sa lobise, tibuke",
     "title_language": "et",
     "type": "collection",
-    "author": "Orbita",
+    "author": {
+      "ru": "Орбита",
+      "et": "Orbita",
+      "en": "Orbita"
+    },
     "imprint": "Kite",
     "series": null,
     "subtitle": "luuletused",
@@ -3299,7 +3285,11 @@
     "description_sources": [
       {
         "url": "https://kotjuh.livejournal.com/333113.html",
-        "label": "Igor Kotjuh"
+        "label": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       }
     ],
     "sources": [
@@ -3347,7 +3337,11 @@
           "et": "Autorid",
           "en": "Authors"
         },
-        "name": "Semjon Hanin · Vladimir Svetlov · Sergei Timofejev · Artur Punte"
+        "name": {
+          "ru": "Семен Ханин · Владимир Светлов · Сергей Тимофеев · Артур Пунте",
+          "et": "Semjon Hanin · Vladimir Svetlov · Sergei Timofejev · Artur Punte",
+          "en": "Semjon Hanin · Vladimir Svetlov · Sergei Timofejev · Artur Punte"
+        }
       },
       {
         "role": {
@@ -3355,7 +3349,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Aare Pilv"
+        "name": {
+          "ru": "Ааре Пильв",
+          "et": "Aare Pilv",
+          "en": "Aare Pilv"
+        }
       },
       {
         "role": {
@@ -3363,7 +3361,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Katrin Väli"
+        "name": {
+          "ru": "Катрин Вяли",
+          "et": "Katrin Väli",
+          "en": "Katrin Väli"
+        }
       },
       {
         "role": {
@@ -3371,7 +3373,11 @@
           "et": "Eessõna",
           "en": "Foreword"
         },
-        "name": "Aare Pilv"
+        "name": {
+          "ru": "Ааре Пильв",
+          "et": "Aare Pilv",
+          "en": "Aare Pilv"
+        }
       },
       {
         "role": {
@@ -3379,7 +3385,11 @@
           "et": "Järelsõna",
           "en": "Afterword"
         },
-        "name": "Aare Pilv"
+        "name": {
+          "ru": "Ааре Пильв",
+          "et": "Aare Pilv",
+          "en": "Aare Pilv"
+        }
       },
       {
         "role": {
@@ -3387,7 +3397,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Zane Ernštreite"
+        "name": {
+          "ru": "Зане Эрнштрейте",
+          "et": "Zane Ernštreite",
+          "en": "Zane Ernštreite"
+        }
       },
       {
         "role": {
@@ -3395,49 +3409,126 @@
           "et": "Küljendus",
           "en": "Layout"
         },
-        "name": "Zane Ernštreite"
+        "name": {
+          "ru": "Зане Эрнштрейте",
+          "et": "Zane Ernštreite",
+          "en": "Zane Ernštreite"
+        }
       }
     ],
     "bibliographic_credits": "Hanin, Semjon (1970-) [autor]; Svetlov, Vladimir (1973-) [autor]; Timofejev, Sergei (1970-) [autor]; Ernštreite, Zane (1973-) [kujundaja]; Pilv, Aare (1976-) [tõlkija]; Pilv, Aare (1976-) [järelsõna autor]; Punte, Artur (1977-) [autor]; Väli, Katrin (1956-) [toimetaja]",
-    "collection_authors": "Semjon Hanin · Artur Punte · Vladimir Svetlov · Sergei Timofejev",
+    "collection_authors": {
+      "ru": "Семен Ханин · Артур Пунте · Владимир Светлов · Сергей Тимофеев",
+      "et": "Semjon Hanin · Artur Punte · Vladimir Svetlov · Sergei Timofejev",
+      "en": "Semjon Hanin · Artur Punte · Vladimir Svetlov · Sergei Timofejev"
+    },
     "aliases": [
       "Orbita",
       "Eesti keeles sa lobise, tibuke",
-      "Орбита"
+      "Орбита",
+      "Semyon Khanin",
+      "Semjons Haņins",
+      "Artūrs Punte",
+      "Vladimirs Svetlovs",
+      "Sergejs Timofejevs",
+      "Sergej Timofejev",
+      "Arthur Punte"
     ],
-    "author_index": [
-      "Orbita",
-      "Semjon Hanin",
-      "Artur Punte",
-      "Vladimir Svetlov",
-      "Sergei Timofejev"
-    ],
-    "schema_people": {
-      "author": [
-        {
-          "@type": "Organization",
-          "name": "Orbita"
-        },
-        {
-          "@type": "Person",
-          "name": "Semjon Hanin"
-        },
-        {
-          "@type": "Person",
-          "name": "Artur Punte"
-        },
-        {
-          "@type": "Person",
-          "name": "Vladimir Svetlov"
-        },
-        {
-          "@type": "Person",
-          "name": "Sergei Timofejev"
-        }
+    "author_index": {
+      "ru": [
+        "Орбита",
+        "Семен Ханин",
+        "Артур Пунте",
+        "Владимир Светлов",
+        "Сергей Тимофеев"
+      ],
+      "et": [
+        "Orbita",
+        "Semjon Hanin",
+        "Artur Punte",
+        "Vladimir Svetlov",
+        "Sergei Timofejev"
+      ],
+      "en": [
+        "Orbita",
+        "Semjon Hanin",
+        "Artur Punte",
+        "Vladimir Svetlov",
+        "Sergei Timofejev"
       ]
     },
     "ester_physical_description": "133, [1] lk. : portr. ; 20 cm",
-    "pages_ester": "133, [1]"
+    "pages_ester": "133, [1]",
+    "schema_people": {
+      "author": {
+        "ru": [
+          {
+            "@type": "Organization",
+            "name": "Орбита"
+          },
+          {
+            "@type": "Person",
+            "name": "Семен Ханин"
+          },
+          {
+            "@type": "Person",
+            "name": "Артур Пунте"
+          },
+          {
+            "@type": "Person",
+            "name": "Владимир Светлов"
+          },
+          {
+            "@type": "Person",
+            "name": "Сергей Тимофеев"
+          }
+        ],
+        "et": [
+          {
+            "@type": "Organization",
+            "name": "Orbita"
+          },
+          {
+            "@type": "Person",
+            "name": "Semjon Hanin"
+          },
+          {
+            "@type": "Person",
+            "name": "Artur Punte"
+          },
+          {
+            "@type": "Person",
+            "name": "Vladimir Svetlov"
+          },
+          {
+            "@type": "Person",
+            "name": "Sergei Timofejev"
+          }
+        ],
+        "en": [
+          {
+            "@type": "Organization",
+            "name": "Orbita"
+          },
+          {
+            "@type": "Person",
+            "name": "Semjon Hanin"
+          },
+          {
+            "@type": "Person",
+            "name": "Artur Punte"
+          },
+          {
+            "@type": "Person",
+            "name": "Vladimir Svetlov"
+          },
+          {
+            "@type": "Person",
+            "name": "Sergei Timofejev"
+          }
+        ]
+      }
+    }
   },
   {
     "id": "b44389541",
@@ -3522,7 +3613,11 @@
           "et": "Koostaja",
           "en": "Compilation"
         },
-        "name": "Igor Kotjuh"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -3530,7 +3625,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Kajar Pruul"
+        "name": {
+          "ru": "Каяр Пруул",
+          "et": "Kajar Pruul",
+          "en": "Kajar Pruul"
+        }
       },
       {
         "role": {
@@ -3538,7 +3637,11 @@
           "et": "Eessõna",
           "en": "Foreword"
         },
-        "name": "Igor Kotjuh"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -3546,11 +3649,19 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Asko Künnap"
+        "name": {
+          "ru": "Аско Кюннап",
+          "et": "Asko Künnap",
+          "en": "Asko Künnap"
+        }
       }
     ],
     "bibliographic_credits": "Kotjuh, Igor (1978-) [koostaja]; Kotjuh, Igor (1978-) [eessõna autor]; Pruul, Kajar (1959-) [toimetaja]; Künnap, Asko (1971-) [kujundaja]",
-    "collection_authors": "Boriss Baljasnõi · Piret Bristol · Doris Kareva · Kauksi Ülle · (:)kivisildnik · Hasso Krull · Jaan Malin · Arne Merilai · Veiko Märka · Kirsti Oidekivi · Eeva Park · Linnar Priimägi · Valeria Ränik · Peeter Sauter · Jelena Skulskaja · Triin Soomets · Katrin Väli · Märt Väljataga · Tõnu Õnnepalu",
+    "collection_authors": {
+      "ru": "Борис Балясный · Пирет Бристоль · Дорис Карева · Каукси Юлле · Кивисильдник · Хассо Крулль · Яан Малин · Арне Мерилай · Вейко Мярка · Кирсти Ойдекиви · Ээва Парк · Линнар Приймяги · Валерия Ряник · Пеэтер Саутер · Елена Скульская · Трийн Соометс · Катрин Вяли · Мярт Вяльятага · Тыну Ыннепалу",
+      "et": "Boriss Baljasnõi · Piret Bristol · Doris Kareva · Kauksi Ülle · (:)kivisildnik · Hasso Krull · Jaan Malin · Arne Merilai · Veiko Märka · Kirsti Oidekivi · Eeva Park · Linnar Priimägi · Valeria Ränik · Peeter Sauter · Jelena Skulskaja · Triin Soomets · Katrin Väli · Märt Väljataga · Tõnu Õnnepalu",
+      "en": "Boriss Baljasnõi · Piret Bristol · Doris Kareva · Kauksi Ülle · (:)kivisildnik · Hasso Krull · Jaan Malin · Arne Merilai · Veiko Märka · Kirsti Oidekivi · Eeva Park · Linnar Priimägi · Valeria Ränik · Peeter Sauter · Jelena Skulskaja · Triin Soomets · Katrin Väli · Märt Väljataga · Tõnu Õnnepalu"
+    },
     "collection_sources": [
       {
         "url": "https://kultuur.err.ee/307225/ilmus-esseekogumik-luule-olemuse-kohta",
@@ -3568,10 +3679,11 @@
     "title": "Kuidas kujutada päeva?",
     "title_language": "et",
     "type": "book",
-    "author": "Igor Kotjuh",
-    "author_index": [
-      "Igor Kotjuh"
-    ],
+    "author": {
+      "ru": "Игорь Котюх",
+      "et": "Igor Kotjuh",
+      "en": "Igor Kotjuh"
+    },
     "imprint": "Kite",
     "series": null,
     "isbn": [
@@ -3656,7 +3768,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Katrin Väli · Igor Kotjuh"
+        "name": {
+          "ru": "Катрин Вяли · Игорь Котюх",
+          "et": "Katrin Väli · Igor Kotjuh",
+          "en": "Katrin Väli · Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -3664,7 +3780,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Katrin Väli"
+        "name": {
+          "ru": "Катрин Вяли",
+          "et": "Katrin Väli",
+          "en": "Katrin Väli"
+        }
       },
       {
         "role": {
@@ -3672,7 +3792,11 @@
           "et": "Järelsõna",
           "en": "Afterword"
         },
-        "name": "P. I Filimonov"
+        "name": {
+          "ru": "П. И. Филимонов",
+          "et": "P. I. Filimonov",
+          "en": "P. I. Filimonov"
+        }
       },
       {
         "role": {
@@ -3680,7 +3804,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Asko Künnap"
+        "name": {
+          "ru": "Аско Кюннап",
+          "et": "Asko Künnap",
+          "en": "Asko Künnap"
+        }
       }
     ],
     "bibliographic_credits": "Väli, Katrin (1956-) [tõlkija]; Väli, Katrin (1956-) [toimetaja]; Filimonov, P. I (1975-) [järelsõna autor]; Künnap, Asko (1971-) [kujundaja]",
@@ -3698,24 +3826,22 @@
         "b47464616"
       ]
     },
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Igor Kotjuh"
-      }
-    },
     "ester_physical_description": "125, [3] lk. ; 22 cm",
-    "pages_ester": "125, [3]"
+    "pages_ester": "125, [3]",
+    "aliases": [
+      "Igor Kotyukh"
+    ]
   },
   {
     "id": "b44951206",
     "title": "Meelika",
     "title_language": "et",
     "type": "book",
-    "author": "Sergei Zavjalov",
-    "author_index": [
-      "Sergei Zavjalov"
-    ],
+    "author": {
+      "ru": "Сергей Завьялов",
+      "et": "Sergei Zavjalov",
+      "en": "Sergei Zavjalov"
+    },
     "imprint": "Kite",
     "series": "pen",
     "subtitle": "Kõned",
@@ -3753,7 +3879,11 @@
     "description_sources": [
       {
         "url": "https://kotjuh.livejournal.com/332664.html",
-        "label": "Igor Kotjuh"
+        "label": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       }
     ],
     "sources": [
@@ -3793,7 +3923,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Katrin Väli · Aare Pilv"
+        "name": {
+          "ru": "Катрин Вяли · Ааре Пильв",
+          "et": "Katrin Väli · Aare Pilv",
+          "en": "Katrin Väli · Aare Pilv"
+        }
       },
       {
         "role": {
@@ -3801,7 +3935,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Katrin Väli · Aare Pilv"
+        "name": {
+          "ru": "Катрин Вяли · Ааре Пильв",
+          "et": "Katrin Väli · Aare Pilv",
+          "en": "Katrin Väli · Aare Pilv"
+        }
       },
       {
         "role": {
@@ -3809,7 +3947,11 @@
           "et": "Eessõna",
           "en": "Foreword"
         },
-        "name": "Aare Pilv"
+        "name": {
+          "ru": "Ааре Пильв",
+          "et": "Aare Pilv",
+          "en": "Aare Pilv"
+        }
       },
       {
         "role": {
@@ -3817,7 +3959,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Marek Allvee"
+        "name": {
+          "ru": "Марек Аллвеэ",
+          "et": "Marek Allvee",
+          "en": "Marek Allvee"
+        }
       }
     ],
     "bibliographic_credits": "Väli, Katrin (1956-) [tõlkija]; Väli, Katrin (1956-) [toimetaja]; Pilv, Aare (1976-) [tõlkija]; Pilv, Aare (1976-) [toimetaja]; Pilv, Aare (1976-) [eessõna autor]; Allvee, Marek (1974-) [kujundaja]",
@@ -3833,12 +3979,6 @@
         "b44788435"
       ]
     },
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Sergei Zavjalov"
-      }
-    },
     "ester_physical_description": "144 lk. ; 23 cm",
     "series_no": 4
   },
@@ -3847,10 +3987,20 @@
     "title": "Tselluloos",
     "title_language": "et",
     "type": "book",
-    "author": "Katrin Väli",
-    "author_index": [
-      "Katrin Väli"
-    ],
+    "author": {
+      "ru": [
+        "П. И. Филимонов",
+        "Катрин Вяли"
+      ],
+      "et": [
+        "Katrin Väli",
+        "P. I. Filimonov"
+      ],
+      "en": [
+        "Katrin Väli",
+        "P. I. Filimonov"
+      ]
+    },
     "imprint": "Kite",
     "series": null,
     "subtitle": "luuletused",
@@ -3865,12 +4015,15 @@
     "printing_place": "Tallinn",
     "height": "21 cm",
     "language": {
-      "ru": "Эстонский",
-      "et": "eesti",
-      "en": "Estonian"
+      "ru": "Эстонский и русский",
+      "et": "eesti ja vene",
+      "en": "Estonian and Russian"
     },
     "ester_id": "b44739886",
-    "language_code": "est",
+    "language_code": [
+      "et",
+      "ru"
+    ],
     "identifier": "b44739886",
     "verification_status": "national-bibliography",
     "cover": "assets/covers/b44739886.webp",
@@ -3888,7 +4041,11 @@
     "description_sources": [
       {
         "url": "https://kotjuh.livejournal.com/332307.html",
-        "label": "Igor Kotjuh"
+        "label": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       }
     ],
     "sources": [
@@ -3924,11 +4081,15 @@
     "credits": [
       {
         "role": {
-          "ru": "Авторы",
-          "et": "Autorid",
-          "en": "Authors"
+          "ru": "Стихи и взаимные переводы",
+          "et": "Luuletused ja vastastikused tõlked",
+          "en": "Poems and translations of each other’s work"
         },
-        "name": "P. I Filimonov"
+        "name": {
+          "ru": "П. И. Филимонов · Катрин Вяли",
+          "et": "Katrin Väli · P. I. Filimonov",
+          "en": "Katrin Väli · P. I. Filimonov"
+        }
       },
       {
         "role": {
@@ -3936,7 +4097,11 @@
           "et": "Illustratsioonid",
           "en": "Illustrations"
         },
-        "name": "Hendrik Väli"
+        "name": {
+          "ru": "Хендрик Вяли",
+          "et": "Hendrik Väli",
+          "en": "Hendrik Väli"
+        }
       },
       {
         "role": {
@@ -3944,7 +4109,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Hendrik Väli"
+        "name": {
+          "ru": "Хендрик Вяли",
+          "et": "Hendrik Väli",
+          "en": "Hendrik Väli"
+        }
       },
       {
         "role": {
@@ -3952,31 +4121,38 @@
           "et": "Fotod",
           "en": "Photography"
         },
-        "name": "Hendrik Väli"
+        "name": {
+          "ru": "Хендрик Вяли",
+          "et": "Hendrik Väli",
+          "en": "Hendrik Väli"
+        }
       }
     ],
     "bibliographic_credits": "Filimonov, P. I (1975-) [autor]; Väli, Hendrik (1986-) [illustreerija]; Väli, Hendrik (1986-) [kujundaja]",
     "related": {
       "label": {
-        "ru": "Другие книги автора",
-        "et": "Sama autori raamatuid",
-        "en": "Other books by this author"
+        "ru": "Другие книги авторов",
+        "et": "Samade autorite raamatuid",
+        "en": "Other books by the authors"
       },
       "ids": [
-        "b29257463"
+        "b29257463",
+        "b29885838"
       ]
-    },
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Katrin Väli"
-      }
     },
     "ester_physical_description": "[194] lk. eraldi pag. : ill. ; 21 cm",
     "pages_ester": {
       "ru": "[194], раздельная пагинация",
       "et": "[194], eraldi paginatsioon",
       "en": "[194], in separate paginations"
+    },
+    "aliases": [
+      "П.И.Филимонов",
+      "P. I Filimonov",
+      "Целлюлоза"
+    ],
+    "schema_extra": {
+      "alternateName": "Целлюлоза"
     }
   },
   {
@@ -3984,10 +4160,11 @@
     "title": "Tule, külm jõgi",
     "title_language": "et",
     "type": "book",
-    "author": "Karen Connelly",
-    "author_index": [
-      "Karen Connelly"
-    ],
+    "author": {
+      "ru": "Карен Коннелли",
+      "et": "Karen Connelly",
+      "en": "Karen Connelly"
+    },
     "imprint": "Kite",
     "series": "pen",
     "isbn": [
@@ -4064,7 +4241,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Kätlin Kaldmaa"
+        "name": {
+          "ru": "Кятлин Калдмаа",
+          "et": "Kätlin Kaldmaa",
+          "en": "Kätlin Kaldmaa"
+        }
       },
       {
         "role": {
@@ -4072,7 +4253,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Kai Aareleid"
+        "name": {
+          "ru": "Кай Аарелейд",
+          "et": "Kai Aareleid",
+          "en": "Kai Aareleid"
+        }
       },
       {
         "role": {
@@ -4080,7 +4265,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Marek Allvee"
+        "name": {
+          "ru": "Марек Аллвеэ",
+          "et": "Marek Allvee",
+          "en": "Marek Allvee"
+        }
       }
     ],
     "bibliographic_credits": "Kaldmaa, Kätlin (1970-) [tõlkija]; Aareleid, Kai (1972-) [toimetaja]; Allvee, Marek (1974-) [kujundaja]",
@@ -4096,12 +4285,6 @@
         "b44951206"
       ]
     },
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Karen Connelly"
-      }
-    },
     "ester_physical_description": "96 lk. ; 21 cm",
     "series_no": 3
   },
@@ -4110,10 +4293,11 @@
     "title": "Пела, пока все не закончилось",
     "title_language": "ru",
     "type": "book",
-    "author": "P. I Filimonov",
-    "author_index": [
-      "P. I Filimonov"
-    ],
+    "author": {
+      "ru": "П. И. Филимонов",
+      "et": "P. I. Filimonov",
+      "en": "P. I. Filimonov"
+    },
     "imprint": "Kite",
     "series": null,
     "isbn": [
@@ -4190,7 +4374,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Olga Titova · Ольга Титова"
+        "name": {
+          "ru": "Ольга Титова",
+          "et": "Olga Titova",
+          "en": "Olga Titova"
+        }
       },
       {
         "role": {
@@ -4198,7 +4386,11 @@
           "et": "Kaanekunstnik",
           "en": "Cover artist"
         },
-        "name": "Алена Гинейко"
+        "name": {
+          "ru": "Алена Гинейко",
+          "et": "Aljona Gineiko",
+          "en": "Aljona Gineiko"
+        }
       },
       {
         "role": {
@@ -4270,24 +4462,23 @@
         ]
       }
     ],
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "P. I Filimonov"
-      }
-    },
     "ester_physical_description": "241, [2] lk. ; 21 cm",
-    "pages_ester": "241, [2]"
+    "pages_ester": "241, [2]",
+    "aliases": [
+      "П.И.Филимонов",
+      "P. I Filimonov"
+    ]
   },
   {
     "id": "b44536264",
     "title": "Синяя бабочка",
     "title_language": "ru",
     "type": "book",
-    "author": "Karl Ristikivi",
-    "author_index": [
-      "Karl Ristikivi"
-    ],
+    "author": {
+      "ru": "Карл Ристикиви",
+      "et": "Karl Ristikivi",
+      "en": "Karl Ristikivi"
+    },
     "imprint": "Kite",
     "series": null,
     "isbn": [
@@ -4324,7 +4515,11 @@
     "description_sources": [
       {
         "url": "https://kotjuh.livejournal.com/331449.html",
-        "label": "Igor Kotjuh"
+        "label": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       }
     ],
     "sources": [
@@ -4364,7 +4559,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Ljudmilla Simagina · Людмила Симагина"
+        "name": {
+          "ru": "Людмила Симагина",
+          "et": "Ljudmilla Simagina",
+          "en": "Ljudmilla Simagina"
+        }
       },
       {
         "role": {
@@ -4372,7 +4571,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Olga Titova"
+        "name": {
+          "ru": "Ольга Титова",
+          "et": "Olga Titova",
+          "en": "Olga Titova"
+        }
       },
       {
         "role": {
@@ -4380,7 +4583,11 @@
           "et": "Illustratsioonid",
           "en": "Illustrations"
         },
-        "name": "Кристина Вербицкая"
+        "name": {
+          "ru": "Кристина Вербицкая",
+          "et": "Kristina Verbitskaja",
+          "en": "Kristina Verbitskaja"
+        }
       }
     ],
     "bibliographic_credits": "Simagina, Ljudmilla (1938-) [tõlkija]; Titova, Olga (1966-) [toimetaja]; Вербицкая, Кристина [illustreerija]",
@@ -4455,12 +4662,6 @@
         ]
       }
     ],
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Karl Ristikivi"
-      }
-    },
     "ester_physical_description": "223 lk. : ill. ; 23 cm"
   },
   {
@@ -4468,10 +4669,11 @@
     "title": "Vahimadrus kaugel merest",
     "title_language": "et",
     "type": "book",
-    "author": "Hamdam Zakirov",
-    "author_index": [
-      "Hamdam Zakirov"
-    ],
+    "author": {
+      "ru": "Хамдам Закиров",
+      "et": "Hamdam Zakirov",
+      "en": "Hamdam Zakirov"
+    },
     "imprint": "Kite",
     "series": "pen",
     "isbn": [
@@ -4508,7 +4710,11 @@
     "description_sources": [
       {
         "url": "https://kotjuh.livejournal.com/331164.html",
-        "label": "Igor Kotjuh"
+        "label": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       }
     ],
     "sources": [
@@ -4548,7 +4754,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Katrin Väli"
+        "name": {
+          "ru": "Катрин Вяли",
+          "et": "Katrin Väli",
+          "en": "Katrin Väli"
+        }
       },
       {
         "role": {
@@ -4556,7 +4766,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Igor Kotjuh"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -4564,7 +4778,11 @@
           "et": "Järelsõna",
           "en": "Afterword"
         },
-        "name": "Sergei Timofejev"
+        "name": {
+          "ru": "Сергей Тимофеев",
+          "et": "Sergei Timofejev",
+          "en": "Sergei Timofejev"
+        }
       },
       {
         "role": {
@@ -4572,7 +4790,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Marek Allvee"
+        "name": {
+          "ru": "Марек Аллвеэ",
+          "et": "Marek Allvee",
+          "en": "Marek Allvee"
+        }
       }
     ],
     "bibliographic_credits": "Väli, Katrin (1956-) [tõlkija]; Kotjuh, Igor (1978-) [toimetaja]; Timofejev, Sergei (1970-) [järelsõna autor]; Allvee, Marek (1974-) [kujundaja]",
@@ -4588,12 +4810,6 @@
         "b44788435"
       ]
     },
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Hamdam Zakirov"
-      }
-    },
     "ester_physical_description": "68, [2] lk. ; 23 cm",
     "pages_ester": "68, [2]",
     "series_no": 2
@@ -4603,10 +4819,11 @@
     "title": "Vastuseta kirjad",
     "title_language": "et",
     "type": "book",
-    "author": "Triin Tasuja",
-    "author_index": [
-      "Triin Tasuja"
-    ],
+    "author": {
+      "ru": "Трийн Тасуя",
+      "et": "Triin Tasuja",
+      "en": "Triin Tasuja"
+    },
     "imprint": "Kite",
     "series": null,
     "subtitle": "luuletused",
@@ -4688,7 +4905,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Igor Kotjuh"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -4696,16 +4917,14 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Marek Allvee"
+        "name": {
+          "ru": "Марек Аллвеэ",
+          "et": "Marek Allvee",
+          "en": "Marek Allvee"
+        }
       }
     ],
     "bibliographic_credits": "Kotjuh, Igor (1978-) [toimetaja]; Allvee, Marek (1974-) [kujundaja]",
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Triin Tasuja"
-      }
-    },
     "ester_physical_description": "63 lk. ; 21 cm"
   },
   {
@@ -4713,10 +4932,11 @@
     "title": "Белые бабочки ночи",
     "title_language": "ru",
     "type": "book",
-    "author": "Ян Каплинский",
-    "author_index": [
-      "Jaan Kaplinski / Ян Каплинский"
-    ],
+    "author": {
+      "ru": "Ян Каплинский",
+      "et": "Jaan Kaplinski",
+      "en": "Jaan Kaplinski"
+    },
     "imprint": "Kite",
     "series": null,
     "subtitle": "Бѣлыя бабочки ночи : [первый оригинальный сборник стихов автора на русском языке!]",
@@ -4804,7 +5024,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Sergei Zavjalov · Igor Kotjuh · Дарья Суховей · P. I Filimonov"
+        "name": {
+          "ru": "Сергей Завьялов · Игорь Котюх · Дарья Суховей · П. И. Филимонов",
+          "et": "Sergei Zavjalov · Igor Kotjuh · Daria Sukhovey · P. I. Filimonov",
+          "en": "Sergei Zavjalov · Igor Kotjuh · Daria Sukhovey · P. I. Filimonov"
+        }
       },
       {
         "role": {
@@ -4812,7 +5036,11 @@
           "et": "Järelsõna",
           "en": "Afterword"
         },
-        "name": "Sergei Zavjalov"
+        "name": {
+          "ru": "Сергей Завьялов",
+          "et": "Sergei Zavjalov",
+          "en": "Sergei Zavjalov"
+        }
       },
       {
         "role": {
@@ -4820,7 +5048,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Marek Allvee"
+        "name": {
+          "ru": "Марек Аллвеэ",
+          "et": "Marek Allvee",
+          "en": "Marek Allvee"
+        }
       }
     ],
     "bibliographic_credits": "Zavjalov, Sergei (1958-) [toimetaja]; Kotjuh, Igor (1978-) [toimetaja]; Суховей, Дарья [toimetaja]; Filimonov, P. I (1975-) [toimetaja]; Zavjalov, Sergei (1958-) [järelsõna autor]; Allvee, Marek (1974-) [kujundaja]",
@@ -4944,14 +5176,9 @@
         ]
       }
     ],
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Ян Каплинский"
-      }
-    },
     "aliases": [
-      "Белые бабочки ночи ="
+      "Белые бабочки ночи =",
+      "Янъ Каплинскій"
     ],
     "ester_physical_description": "91, [3] lk. ; 21 cm",
     "pages_ester": "91, [3]"
@@ -4961,10 +5188,11 @@
     "title": "Белый корабль Ласнамяэ",
     "title_language": "ru",
     "type": "book",
-    "author": "Viktoria Ladõnskaja-Kubits",
-    "author_index": [
-      "Viktoria Ladõnskaja-Kubits"
-    ],
+    "author": {
+      "ru": "Виктория Ладынская",
+      "et": "Viktoria Ladõnskaja",
+      "en": "Viktoria Ladõnskaja"
+    },
     "imprint": "Kite",
     "series": null,
     "isbn": [
@@ -5001,7 +5229,11 @@
     "description_sources": [
       {
         "url": "https://kotjuh.livejournal.com/330321.html",
-        "label": "Igor Kotjuh"
+        "label": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       }
     ],
     "sources": [
@@ -5041,7 +5273,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "P. I Filimonov"
+        "name": {
+          "ru": "П. И. Филимонов",
+          "et": "P. I. Filimonov",
+          "en": "P. I. Filimonov"
+        }
       },
       {
         "role": {
@@ -5049,28 +5285,42 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Маргит Рандмяэ"
+        "name": {
+          "ru": "Маргит Рандмяэ",
+          "et": "Margit Randmäe",
+          "en": "Margit Randmäe"
+        }
       }
     ],
     "bibliographic_credits": "Filimonov, P. I (1975-) [toimetaja]; Рандмяэ, Маргит [kujundaja]",
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Viktoria Ladõnskaja-Kubits"
-      }
-    },
     "ester_physical_description": "126, [1] lk. : ill. ; 25 cm",
-    "pages_ester": "126, [1]"
+    "pages_ester": "126, [1]",
+    "aliases": [
+      "Виктория Ладынская-Кубитс",
+      "Viktoria Ladõnskaja-Kubits"
+    ]
   },
   {
     "id": "b30857028",
     "title": "Бѣлыя бабочки ночи",
     "title_language": "ru",
     "type": "book",
-    "author": "Ян Каплинский",
-    "author_index": [
-      "Jaan Kaplinski / Ян Каплинский"
-    ],
+    "author": {
+      "ru": "Янъ Каплинскій",
+      "et": "Jaan Kaplinski",
+      "en": "Jaan Kaplinski"
+    },
+    "author_index": {
+      "ru": [
+        "Ян Каплинский"
+      ],
+      "et": [
+        "Jaan Kaplinski"
+      ],
+      "en": [
+        "Jaan Kaplinski"
+      ]
+    },
     "imprint": "Kite",
     "series": null,
     "subtitle": "первый оригинальный сборникъ стиховъ автора на русскомъ языкѣ!",
@@ -5157,7 +5407,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Sergei Zavjalov · Igor Kotjuh · Дарья Суховей · P. I Filimonov"
+        "name": {
+          "ru": "Сергей Завьялов · Игорь Котюх · Дарья Суховей · П. И. Филимонов",
+          "et": "Sergei Zavjalov · Igor Kotjuh · Daria Sukhovey · P. I. Filimonov",
+          "en": "Sergei Zavjalov · Igor Kotjuh · Daria Sukhovey · P. I. Filimonov"
+        }
       },
       {
         "role": {
@@ -5165,7 +5419,11 @@
           "et": "Järelsõna",
           "en": "Afterword"
         },
-        "name": "Sergei Zavjalov"
+        "name": {
+          "ru": "Сергей Завьялов",
+          "et": "Sergei Zavjalov",
+          "en": "Sergei Zavjalov"
+        }
       },
       {
         "role": {
@@ -5173,7 +5431,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Marek Allvee"
+        "name": {
+          "ru": "Марек Аллвеэ",
+          "et": "Marek Allvee",
+          "en": "Marek Allvee"
+        }
       }
     ],
     "bibliographic_credits": "Zavjalov, Sergei (1958-) [toimetaja]; Kotjuh, Igor (1978-) [toimetaja]; Суховей, Дарья [toimetaja]; Filimonov, P. I (1975-) [toimetaja]; Zavjalov, Sergei (1958-) [järelsõna autor]; Allvee, Marek (1974-) [kujundaja]",
@@ -5278,12 +5540,6 @@
         ]
       }
     ],
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Ян Каплинский"
-      }
-    },
     "ester_physical_description": "91, III lk. ; 20 cm",
     "pages_ester": "91, III"
   },
@@ -5297,9 +5553,6 @@
       "et": "Maarja Kangro",
       "en": "Maarja Kangro"
     },
-    "author_index": [
-      "Maarja Kangro"
-    ],
     "imprint": "Kite",
     "series": null,
     "subtitle": "стихи",
@@ -5496,20 +5749,6 @@
       }
     ],
     "schema_people": {
-      "author": {
-        "ru": {
-          "@type": "Person",
-          "name": "Маарья Кангро"
-        },
-        "et": {
-          "@type": "Person",
-          "name": "Maarja Kangro"
-        },
-        "en": {
-          "@type": "Person",
-          "name": "Maarja Kangro"
-        }
-      },
       "editor": {
         "ru": {
           "@type": "Person",
@@ -5548,10 +5787,11 @@
     "title": "ktrn",
     "title_language": "et",
     "type": "book",
-    "author": "Katrin Väli",
-    "author_index": [
-      "Katrin Väli"
-    ],
+    "author": {
+      "ru": "Катрин Вяли",
+      "et": "Katrin Väli",
+      "en": "Katrin Väli"
+    },
     "imprint": "Kite",
     "series": null,
     "isbn": [
@@ -5629,7 +5869,11 @@
           "et": "Koostaja",
           "en": "Compilation"
         },
-        "name": "Hendrik Väli"
+        "name": {
+          "ru": "Хендрик Вяли",
+          "et": "Hendrik Väli",
+          "en": "Hendrik Väli"
+        }
       },
       {
         "role": {
@@ -5637,7 +5881,11 @@
           "et": "Illustratsioonid",
           "en": "Illustrations"
         },
-        "name": "Hendrik Väli"
+        "name": {
+          "ru": "Хендрик Вяли",
+          "et": "Hendrik Väli",
+          "en": "Hendrik Väli"
+        }
       },
       {
         "role": {
@@ -5645,7 +5893,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Hendrik Väli"
+        "name": {
+          "ru": "Хендрик Вяли",
+          "et": "Hendrik Väli",
+          "en": "Hendrik Väli"
+        }
       }
     ],
     "bibliographic_credits": "Väli, Hendrik (1986-) [koostaja]; Väli, Hendrik (1986-) [illustreerija]; Väli, Hendrik (1986-) [kujundaja]",
@@ -5660,12 +5912,6 @@
       ]
     },
     "medium": "print",
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Katrin Väli"
-      }
-    },
     "ester_physical_description": "69, [2] lk. : ill. ; 21 cm",
     "pages_ester": "69, [2]",
     "legacy_ids": [
@@ -5677,10 +5923,11 @@
     "title": "Nekroloogide kirjutamise oskus",
     "title_language": "et",
     "type": "book",
-    "author": "P. I Filimonov",
-    "author_index": [
-      "P. I Filimonov"
-    ],
+    "author": {
+      "ru": "П. И. Филимонов",
+      "et": "P. I. Filimonov",
+      "en": "P. I. Filimonov"
+    },
     "imprint": "Kite",
     "series": null,
     "subtitle": "novellid",
@@ -5718,7 +5965,11 @@
     "description_sources": [
       {
         "url": "https://kotjuh.livejournal.com/328875.html",
-        "label": "Igor Kotjuh"
+        "label": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       }
     ],
     "sources": [
@@ -5758,7 +6009,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Katrin Väli · Kajar Pruul · P. I Filimonov"
+        "name": {
+          "ru": "Катрин Вяли · Каяр Пруул · П. И. Филимонов",
+          "et": "Katrin Väli · Kajar Pruul · P. I. Filimonov",
+          "en": "Katrin Väli · Kajar Pruul · P. I. Filimonov"
+        }
       },
       {
         "role": {
@@ -5766,7 +6021,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Krista Leppikson"
+        "name": {
+          "ru": "Криста Леппиксон",
+          "et": "Krista Leppikson",
+          "en": "Krista Leppikson"
+        }
       },
       {
         "role": {
@@ -5774,7 +6033,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Anne Pikkov"
+        "name": {
+          "ru": "Анне Пикков",
+          "et": "Anne Pikkov",
+          "en": "Anne Pikkov"
+        }
       }
     ],
     "bibliographic_credits": "Väli, Katrin (1956-) [tõlkija]; Pruul, Kajar (1959-) [tõlkija]; Filimonov, P. I (1975-) [tõlkija]; Leppikson, Krista (1953-) [toimetaja]; Pikkov, Anne (1974-) [kujundaja]",
@@ -5792,30 +6055,21 @@
         "b51740564"
       ]
     },
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "P. I Filimonov"
-      }
-    },
-    "ester_physical_description": "213 lk. ; 21 cm"
+    "ester_physical_description": "213 lk. ; 21 cm",
+    "aliases": [
+      "П.И.Филимонов",
+      "P. I Filimonov"
+    ]
   },
   {
     "id": "b30006612",
     "title": "Ühe jalaga põhjas",
     "title_language": "et",
     "type": "book",
-    "author": "Andra Teede",
-    "author_index": {
-      "ru": [
-        "Andra Teede (Андра Теэде)"
-      ],
-      "et": [
-        "Andra Teede"
-      ],
-      "en": [
-        "Andra Teede"
-      ]
+    "author": {
+      "ru": "Андра Теэде",
+      "et": "Andra Teede",
+      "en": "Andra Teede"
     },
     "imprint": "Kite",
     "series": null,
@@ -5853,7 +6107,11 @@
     "description_sources": [
       {
         "url": "https://kotjuh.livejournal.com/329063.html",
-        "label": "Igor Kotjuh"
+        "label": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       }
     ],
     "sources": [
@@ -5893,7 +6151,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Piret Jaaks"
+        "name": {
+          "ru": "Пирет Яакс",
+          "et": "Piret Jaaks",
+          "en": "Piret Jaaks"
+        }
       },
       {
         "role": {
@@ -5901,7 +6163,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Kertu Sillaste"
+        "name": {
+          "ru": "Керту Силласте",
+          "et": "Kertu Sillaste",
+          "en": "Kertu Sillaste"
+        }
       },
       {
         "role": {
@@ -5909,7 +6175,11 @@
           "et": "Fotod",
           "en": "Photography"
         },
-        "name": "Andra Teede"
+        "name": {
+          "ru": "Андра Теэде",
+          "et": "Andra Teede",
+          "en": "Andra Teede"
+        }
       }
     ],
     "bibliographic_credits": "Jaaks, Piret (1980-) [toimetaja]; Sillaste, Kertu (1973-) [kujundaja]; Teede, Andra (1988-) [fotograaf]",
@@ -5965,24 +6235,22 @@
         ]
       }
     ],
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Andra Teede"
-      }
-    },
     "ester_physical_description": "54, [2] lk. : ill. ; 21 cm",
-    "pages_ester": "54, [2]"
+    "pages_ester": "54, [2]",
+    "aliases": [
+      "Андра Тээде"
+    ]
   },
   {
     "id": "b29519317",
     "title": "Волшебный и грозный мир природы",
     "title_language": "ru",
     "type": "book",
-    "author": "Mehis Heinsaar",
-    "author_index": [
-      "Mehis Heinsaar"
-    ],
+    "author": {
+      "ru": "Мехис Хейнсаар",
+      "et": "Mehis Heinsaar",
+      "en": "Mehis Heinsaar"
+    },
     "imprint": "Kite",
     "series": null,
     "isbn": [
@@ -6068,7 +6336,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "P. I Filimonov · П. И. Филимонов"
+        "name": {
+          "ru": "П. И. Филимонов",
+          "et": "P. I. Filimonov",
+          "en": "P. I. Filimonov"
+        }
       },
       {
         "role": {
@@ -6076,7 +6348,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Olga Titova · Ольга Титова"
+        "name": {
+          "ru": "Ольга Титова",
+          "et": "Olga Titova",
+          "en": "Olga Titova"
+        }
       },
       {
         "role": {
@@ -6084,7 +6360,11 @@
           "et": "Illustratsioonid",
           "en": "Illustrations"
         },
-        "name": "Priit Pärn · Прийт Пярн"
+        "name": {
+          "ru": "Прийт Пярн",
+          "et": "Priit Pärn",
+          "en": "Priit Pärn"
+        }
       },
       {
         "role": {
@@ -6092,7 +6372,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Кюлли Куузик"
+        "name": {
+          "ru": "Кюлли Куузик",
+          "et": "Külli Kuusik",
+          "en": "Külli Kuusik"
+        }
       }
     ],
     "bibliographic_credits": "Filimonov, P. I (1975-) [tõlkija]; Titova, Olga (1966-) [toimetaja]; Pärn, Priit (1946-) [illustreerija]; Куузик, Кюлли [kujundaja]",
@@ -6177,12 +6461,6 @@
         ]
       }
     ],
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Mehis Heinsaar"
-      }
-    },
     "ester_physical_description": "160 lk. : ill. ; 24 cm",
     "legacy_ids": [
       "b29977265"
@@ -6193,10 +6471,11 @@
     "title": "Страсти по Силламяэ",
     "title_language": "ru",
     "type": "book",
-    "author": "Andrei Hvostov",
-    "author_index": [
-      "Andrei Hvostov"
-    ],
+    "author": {
+      "ru": "Андрей Хвостов",
+      "et": "Andrei Hvostov",
+      "en": "Andrei Hvostov"
+    },
     "imprint": "Kite",
     "series": null,
     "isbn": [
@@ -6278,9 +6557,9 @@
           "en": "Translation"
         },
         "name": {
-          "ru": "П. И Филимонов · П. И. Филимонов",
-          "et": "P. I Filimonov · П. И. Филимонов",
-          "en": "P. I Filimonov · П. И. Филимонов"
+          "ru": "П. И. Филимонов",
+          "et": "P. I. Filimonov",
+          "en": "P. I. Filimonov"
         }
       },
       {
@@ -6291,8 +6570,8 @@
         },
         "name": {
           "ru": "Ольга Титова",
-          "et": "Olga Titova · Ольга Титова",
-          "en": "Olga Titova · Ольга Титова"
+          "et": "Olga Titova",
+          "en": "Olga Titova"
         }
       },
       {
@@ -6301,7 +6580,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Маргит Рандмяэ"
+        "name": {
+          "ru": "Маргит Рандмяэ",
+          "et": "Margit Randmäe",
+          "en": "Margit Randmäe"
+        }
       },
       {
         "role": {
@@ -6309,7 +6592,11 @@
           "et": "Küljendus",
           "en": "Layout"
         },
-        "name": "Керту Силласте"
+        "name": {
+          "ru": "Керту Силласте",
+          "et": "Kertu Sillaste",
+          "en": "Kertu Sillaste"
+        }
       }
     ],
     "bibliographic_credits": "Filimonov, P. I (1975-) [tõlkija]; Titova, Olga (1966-) [toimetaja]; Рандмяэ, Маргит [kujundaja]; Филимонов, П. И (1975-) [tõlkija]; Титова, Ольга (1966-) [toimetaja]",
@@ -6435,12 +6722,6 @@
         ]
       }
     ],
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Andrei Hvostov"
-      }
-    },
     "ester_physical_description": "391 lk. : ill. ; 25 cm"
   },
   {
@@ -6448,10 +6729,11 @@
     "title": "Украденный оранжевый велосипед",
     "title_language": "ru",
     "type": "book",
-    "author": "Mika Keränen",
-    "author_index": [
-      "Mika Keränen"
-    ],
+    "author": {
+      "ru": "Мика Керянен",
+      "et": "Mika Keränen",
+      "en": "Mika Keränen"
+    },
     "imprint": "Kite",
     "series": null,
     "isbn": [
@@ -6532,7 +6814,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Igor Kotjuh · Игорь Котюх"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -6540,7 +6826,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Olga Titova · Ольга Титова"
+        "name": {
+          "ru": "Ольга Титова",
+          "et": "Olga Titova",
+          "en": "Olga Titova"
+        }
       },
       {
         "role": {
@@ -6548,7 +6838,11 @@
           "et": "Illustratsioonid",
           "en": "Illustrations"
         },
-        "name": "Marja-Liisa Plats · Марья-Лийза Платс"
+        "name": {
+          "ru": "Марья-Лийза Платс",
+          "et": "Marja-Liisa Plats",
+          "en": "Marja-Liisa Plats"
+        }
       },
       {
         "role": {
@@ -6556,7 +6850,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Аннике Лавинг"
+        "name": {
+          "ru": "Аннике Лавинг",
+          "et": "Annike Laving",
+          "en": "Annike Laving"
+        }
       }
     ],
     "bibliographic_credits": "Kotjuh, Igor (1978-) [tõlkija]; Titova, Olga (1966-) [toimetaja]; Plats, Marja-Liisa (1984-) [illustreerija]; Лавинг, Аннике [kujundaja]",
@@ -6602,12 +6900,6 @@
         ]
       }
     ],
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Mika Keränen"
-      }
-    },
     "ester_physical_description": "87, [1] lk. : ill. ; 22 cm",
     "pages_ester": "87, [1]"
   },
@@ -6616,10 +6908,11 @@
     "title": "Эстонский дизайн",
     "title_language": "ru",
     "type": "book",
-    "author": "Igor Kotjuh",
-    "author_index": [
-      "Igor Kotjuh"
-    ],
+    "author": {
+      "ru": "Игорь Котюх",
+      "et": "Igor Kotjuh",
+      "en": "Igor Kotjuh"
+    },
     "imprint": "Kite",
     "series": null,
     "subtitle": "стихи 2009-2013",
@@ -6657,7 +6950,11 @@
     "description_sources": [
       {
         "url": "https://kotjuh.livejournal.com/329656.html",
-        "label": "Igor Kotjuh"
+        "label": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       }
     ],
     "sources": [
@@ -6697,7 +6994,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Igor Kotjuh"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -6705,7 +7006,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Дарья Суховей · Хамдам Закиров"
+        "name": {
+          "ru": "Дарья Суховей · Хамдам Закиров",
+          "et": "Daria Sukhovey · Hamdam Zakirov",
+          "en": "Daria Sukhovey · Hamdam Zakirov"
+        }
       },
       {
         "role": {
@@ -6713,7 +7018,11 @@
           "et": "Järelsõna",
           "en": "Afterword"
         },
-        "name": "Jukka Mallinen"
+        "name": {
+          "ru": "Юкка Маллинен",
+          "et": "Jukka Mallinen",
+          "en": "Jukka Mallinen"
+        }
       },
       {
         "role": {
@@ -6721,7 +7030,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Asko Künnap"
+        "name": {
+          "ru": "Аско Кюннап",
+          "et": "Asko Künnap",
+          "en": "Asko Künnap"
+        }
       }
     ],
     "bibliographic_credits": "Kotjuh, Igor (1978-) [tõlkija]; Суховей, Дарья [toimetaja]; Закиров, Хамдам [toimetaja]; Mallinen, Jukka (1950-) [järelsõna autor]; Künnap, Asko (1971-) [kujundaja]",
@@ -6810,14 +7123,11 @@
         ]
       }
     ],
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Igor Kotjuh"
-      }
-    },
     "ester_physical_description": "114, [3] lk. ; 22 cm",
-    "pages_ester": "114, [3]"
+    "pages_ester": "114, [3]",
+    "aliases": [
+      "Igor Kotyukh"
+    ]
   },
   {
     "id": "kangro-chernyi-pomidor-2013",
@@ -6853,9 +7163,6 @@
       "et": "Maarja Kangro",
       "en": "Maarja Kangro"
     },
-    "author_index": [
-      "Maarja Kangro"
-    ],
     "place": {
       "ru": "Таллинн",
       "et": "Tallinn",
@@ -6942,20 +7249,6 @@
       }
     ],
     "schema_people": {
-      "author": {
-        "ru": {
-          "@type": "Person",
-          "name": "Маарья Кангро"
-        },
-        "et": {
-          "@type": "Person",
-          "name": "Maarja Kangro"
-        },
-        "en": {
-          "@type": "Person",
-          "name": "Maarja Kangro"
-        }
-      },
       "editor": {
         "ru": {
           "@type": "Person",
@@ -7007,10 +7300,11 @@
     "title": "Kui sured nagu kass",
     "title_language": "et",
     "type": "book",
-    "author": "Goran Simić",
-    "author_index": [
-      "Goran Simić"
-    ],
+    "author": {
+      "ru": "Горан Симич",
+      "et": "Goran Simić",
+      "en": "Goran Simić"
+    },
     "imprint": "Kite",
     "series": "pen",
     "isbn": [
@@ -7083,7 +7377,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Kätlin Kaldmaa"
+        "name": {
+          "ru": "Кятлин Калдмаа",
+          "et": "Kätlin Kaldmaa",
+          "en": "Kätlin Kaldmaa"
+        }
       },
       {
         "role": {
@@ -7091,7 +7389,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Evelin Banhard"
+        "name": {
+          "ru": "Эвелин Банхард",
+          "et": "Evelin Banhard",
+          "en": "Evelin Banhard"
+        }
       },
       {
         "role": {
@@ -7099,7 +7401,11 @@
           "et": "Järelsõna",
           "en": "Afterword"
         },
-        "name": "Kätlin Kaldmaa"
+        "name": {
+          "ru": "Кятлин Калдмаа",
+          "et": "Kätlin Kaldmaa",
+          "en": "Kätlin Kaldmaa"
+        }
       },
       {
         "role": {
@@ -7107,7 +7413,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Marek Allvee"
+        "name": {
+          "ru": "Марек Аллвеэ",
+          "et": "Marek Allvee",
+          "en": "Marek Allvee"
+        }
       }
     ],
     "bibliographic_credits": "Kaldmaa, Kätlin (1970-) [tõlkija]; Kaldmaa, Kätlin (1970-) [järelsõna autor]; Banhard, Evelin (1978-) [toimetaja]; Allvee, Marek (1974-) [kujundaja]",
@@ -7123,12 +7433,6 @@
         "b44788435"
       ]
     },
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Goran Simić"
-      }
-    },
     "ester_physical_description": "78, [2] lk. ; 23 cm",
     "pages_ester": "78, [2]",
     "series_no": 1
@@ -7138,10 +7442,11 @@
     "title": "Suur mees juba",
     "title_language": "et",
     "type": "book",
-    "author": "Kaarel B Väljamäe",
-    "author_index": [
-      "Kaarel B Väljamäe"
-    ],
+    "author": {
+      "ru": "Каарел Б. Вяльямяэ",
+      "et": "Kaarel B. Väljamäe",
+      "en": "Kaarel B. Väljamäe"
+    },
     "imprint": "Kite",
     "series": null,
     "isbn": [
@@ -7214,7 +7519,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Igor Kotjuh"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -7222,28 +7531,30 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Tuuliki Tammo"
+        "name": {
+          "ru": "Туулики Таммо",
+          "et": "Tuuliki Tammo",
+          "en": "Tuuliki Tammo"
+        }
       }
     ],
     "bibliographic_credits": "Kotjuh, Igor (1978-) [toimetaja]; Tammo, Tuuliki (1982-) [kujundaja]",
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Kaarel B Väljamäe"
-      }
-    },
     "ester_physical_description": "59, [5] lk. ; 19 cm",
-    "pages_ester": "59, [5]"
+    "pages_ester": "59, [5]",
+    "aliases": [
+      "Kaarel B Väljamäe"
+    ]
   },
   {
     "id": "b28686974",
     "title": "В конце украденного времени",
     "title_language": "ru",
     "type": "book",
-    "author": "Peeter Helme",
-    "author_index": [
-      "Peeter Helme"
-    ],
+    "author": {
+      "ru": "Пеэтер Хельме",
+      "et": "Peeter Helme",
+      "en": "Peeter Helme"
+    },
     "imprint": "Kite",
     "series": null,
     "subtitle": "маленький роман",
@@ -7317,7 +7628,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Мария Эйнман"
+        "name": {
+          "ru": "Мария Эйнман",
+          "et": "Maria Einman",
+          "en": "Maria Einman"
+        }
       },
       {
         "role": {
@@ -7337,16 +7652,14 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Андрес Рыху"
+        "name": {
+          "ru": "Андрес Рыху",
+          "et": "Andres Rõhu",
+          "en": "Andres Rõhu"
+        }
       }
     ],
     "bibliographic_credits": "Эйнман, Мария [tõlkija]; Titova, Olga (1966-) [toimetaja]; Рыху, Андрес (1965-) [kujundaja]; Титова, Ольга (1966-) [toimetaja]",
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Peeter Helme"
-      }
-    },
     "ester_physical_description": "160 lk. ; 18 cm"
   },
   {
@@ -7354,10 +7667,11 @@
     "title": "Игра в пиратов",
     "title_language": "ru",
     "type": "book",
-    "author": "Sass Henno",
-    "author_index": [
-      "Sass Henno"
-    ],
+    "author": {
+      "ru": "Сассь Хенно",
+      "et": "Sass Henno",
+      "en": "Sass Henno"
+    },
     "imprint": "Kite",
     "series": null,
     "subtitle": "повесть для детей",
@@ -7432,9 +7746,9 @@
           "en": "Translation"
         },
         "name": {
-          "ru": "П. И Филимонов · П. И. Филимонов",
-          "et": "P. I Filimonov · П. И. Филимонов",
-          "en": "P. I Filimonov · П. И. Филимонов"
+          "ru": "П. И. Филимонов",
+          "et": "P. I. Filimonov",
+          "en": "P. I. Filimonov"
         }
       },
       {
@@ -7445,8 +7759,8 @@
         },
         "name": {
           "ru": "Ольга Титова",
-          "et": "Olga Titova · Ольга Титова",
-          "en": "Olga Titova · Ольга Титова"
+          "et": "Olga Titova",
+          "en": "Olga Titova"
         }
       },
       {
@@ -7455,18 +7769,19 @@
           "et": "Illustratsioonid",
           "en": "Illustrations"
         },
-        "name": "Pent Talvet · Пент Талвет"
+        "name": {
+          "ru": "Пент Талвет",
+          "et": "Pent Talvet",
+          "en": "Pent Talvet"
+        }
       }
     ],
     "bibliographic_credits": "Filimonov, P. I (1975-) [tõlkija]; Titova, Olga (1966-) [toimetaja]; Talvet, Pent (1983-) [illustreerija]; Филимонов, П. И (1975-) [tõlkija]; Титова, Ольга (1966-) [toimetaja]; Талвет, Пент [illustreerija]",
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Sass Henno"
-      }
-    },
     "ester_physical_description": "126, [1] lk. : ill. ; 23 cm",
-    "pages_ester": "126, [1]"
+    "pages_ester": "126, [1]",
+    "aliases": [
+      "Сасс Хенно"
+    ]
   },
   {
     "id": "b26717050",
@@ -7551,7 +7866,11 @@
           "et": "Koostaja",
           "en": "Compilation"
         },
-        "name": "Igor Kotjuh"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -7559,7 +7878,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Peeter Helme · Kaia Sisask"
+        "name": {
+          "ru": "Пеэтер Хельме · Kaia Sisask",
+          "et": "Peeter Helme · Kaia Sisask",
+          "en": "Peeter Helme · Kaia Sisask"
+        }
       },
       {
         "role": {
@@ -7567,11 +7890,19 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Asko Künnap"
+        "name": {
+          "ru": "Аско Кюннап",
+          "et": "Asko Künnap",
+          "en": "Asko Künnap"
+        }
       }
     ],
     "bibliographic_credits": "Kotjuh, Igor (1978-) [koostaja]; Helme, Peeter (1978-) [toimetaja]; Sisask, Kaia (1967-) [toimetaja]; Künnap, Asko (1971-) [kujundaja]",
-    "collection_authors": "Contra · P. I. Filimonov · Mehis Heinsaar · Aapo Ilves · Mihkel Kaevats · Maarja Kangro · Jan Kaus · Igor Kotjuh · Kalju Kruusa · Asko Künnap · Erkki Luuk · Mathura · Valdur Mikita · Fagira D. Morti · Paavo Piik · Aare Pilv · Juku-Kalle Raid · Jürgen Rooste · Karl Martin Sinijärv · Triin Tasuja · Elo Viiding",
+    "collection_authors": {
+      "ru": "Контра · П. И. Филимонов · Мехис Хейнсаар · Аапо Ильвес · Михкель Каэватс · Маарья Кангро · Ян Каус · Игорь Котюх · Калью Крууса · Аско Кюннап · Эркки Луук · Матхура · Валдур Микита · Фагира Д. Морти · Пааво Пийк · Ааре Пильв · Юку-Калле Райд · Юрген Роосте · Карл Мартин Синиярв · Трийн Тасуя · Эло Вийдинг",
+      "et": "Contra · P. I. Filimonov · Mehis Heinsaar · Aapo Ilves · Mihkel Kaevats · Maarja Kangro · Jan Kaus · Igor Kotjuh · Kalju Kruusa · Asko Künnap · Erkki Luuk · Mathura · Valdur Mikita · Fagira D. Morti · Paavo Piik · Aare Pilv · Juku-Kalle Raid · Jürgen Rooste · Karl Martin Sinijärv · Triin Tasuja · Elo Viiding",
+      "en": "Contra · P. I. Filimonov · Mehis Heinsaar · Aapo Ilves · Mihkel Kaevats · Maarja Kangro · Jan Kaus · Igor Kotjuh · Kalju Kruusa · Asko Künnap · Erkki Luuk · Mathura · Valdur Mikita · Fagira D. Morti · Paavo Piik · Aare Pilv · Juku-Kalle Raid · Jürgen Rooste · Karl Martin Sinijärv · Triin Tasuja · Elo Viiding"
+    },
     "collection_sources": [
       {
         "url": "https://www.oblaka.ee/publishing-house-kite/",
@@ -7661,10 +7992,11 @@
     "title": "Mitteeukleidilise geomeetria tsoon",
     "title_language": "et",
     "type": "book",
-    "author": "P. I Filimonov",
-    "author_index": [
-      "P. I Filimonov"
-    ],
+    "author": {
+      "ru": "П. И. Филимонов",
+      "et": "P. I. Filimonov",
+      "en": "P. I. Filimonov"
+    },
     "imprint": "Kite",
     "series": null,
     "subtitle": "romaan manipulatsioonist",
@@ -7742,7 +8074,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Aare Pilv"
+        "name": {
+          "ru": "Ааре Пильв",
+          "et": "Aare Pilv",
+          "en": "Aare Pilv"
+        }
       },
       {
         "role": {
@@ -7750,7 +8086,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Kajar Pruul"
+        "name": {
+          "ru": "Каяр Пруул",
+          "et": "Kajar Pruul",
+          "en": "Kajar Pruul"
+        }
       },
       {
         "role": {
@@ -7758,7 +8098,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Marek Allvee"
+        "name": {
+          "ru": "Марек Аллвеэ",
+          "et": "Marek Allvee",
+          "en": "Marek Allvee"
+        }
       }
     ],
     "bibliographic_credits": "Pilv, Aare (1976-) [tõlkija]; Pruul, Kajar (1959-) [toimetaja]; Allvee, Marek (1974-) [kujundaja]",
@@ -7776,24 +8120,23 @@
         "b51740564"
       ]
     },
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "P. I Filimonov"
-      }
-    },
     "ester_physical_description": "158, [2] lk. ; 21 cm",
-    "pages_ester": "158, [2]"
+    "pages_ester": "158, [2]",
+    "aliases": [
+      "П.И.Филимонов",
+      "P. I Filimonov"
+    ]
   },
   {
     "id": "b25391689",
     "title": "Usaldusliin",
     "title_language": "et",
     "type": "book",
-    "author": "Igor Kotjuh",
-    "author_index": [
-      "Igor Kotjuh"
-    ],
+    "author": {
+      "ru": "Игорь Котюх",
+      "et": "Igor Kotjuh",
+      "en": "Igor Kotjuh"
+    },
     "imprint": "Kite",
     "series": null,
     "isbn": [
@@ -7830,7 +8173,11 @@
     "description_sources": [
       {
         "url": "https://igorkotjuh.com/wp-content/uploads/2022/09/Usaldusliin.pdf",
-        "label": "Igor Kotjuh"
+        "label": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       }
     ],
     "sources": [
@@ -7870,7 +8217,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Igor Kotjuh · Aare Pilv"
+        "name": {
+          "ru": "Игорь Котюх · Ааре Пильв",
+          "et": "Igor Kotjuh · Aare Pilv",
+          "en": "Igor Kotjuh · Aare Pilv"
+        }
       },
       {
         "role": {
@@ -7878,7 +8229,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Kajar Pruul"
+        "name": {
+          "ru": "Каяр Пруул",
+          "et": "Kajar Pruul",
+          "en": "Kajar Pruul"
+        }
       },
       {
         "role": {
@@ -7886,7 +8241,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Andres Rõhu"
+        "name": {
+          "ru": "Андрес Рыху",
+          "et": "Andres Rõhu",
+          "en": "Andres Rõhu"
+        }
       }
     ],
     "bibliographic_credits": "Kotjuh, Igor (1978-) [tõlkija]; Pilv, Aare (1976-) [tõlkija]; Pruul, Kajar (1959-) [toimetaja]; Rõhu, Andres (1965-2021) [kujundaja]",
@@ -7904,24 +8263,22 @@
         "b47464616"
       ]
     },
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Igor Kotjuh"
-      }
-    },
     "ester_physical_description": "78, [2] lk. ; 21 cm",
-    "pages_ester": "78, [2]"
+    "pages_ester": "78, [2]",
+    "aliases": [
+      "Igor Kotyukh"
+    ]
   },
   {
     "id": "b2628098x",
     "title": "Каарел с тележкой",
     "title_language": "ru",
     "type": "book",
-    "author": "Kristiina Kass",
-    "author_index": [
-      "Kristiina Kass"
-    ],
+    "author": {
+      "ru": "Кристийна Кассь",
+      "et": "Kristiina Kass",
+      "en": "Kristiina Kass"
+    },
     "imprint": "Kite",
     "series": null,
     "isbn": [
@@ -8056,24 +8413,22 @@
         ]
       }
     ],
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Kristiina Kass"
-      }
-    },
     "ester_physical_description": "69, [1] lk. : ill. ; 21 cm",
-    "pages_ester": "69, [1]"
+    "pages_ester": "69, [1]",
+    "aliases": [
+      "Кристийна Касс"
+    ]
   },
   {
     "id": "b24630238",
     "title": "Безумное малабарское чаепитие",
     "title_language": "ru",
     "type": "book",
-    "author": "Nikolai Karajev",
-    "author_index": [
-      "Nikolai Karajev"
-    ],
+    "author": {
+      "ru": "Николай Караев",
+      "et": "Nikolai Karajev",
+      "en": "Nikolai Karajev"
+    },
     "imprint": "Kite",
     "series": "first-flight",
     "series_no": 5,
@@ -8147,7 +8502,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Igor Kotjuh"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -8155,7 +8514,11 @@
           "et": "Illustratsioonid",
           "en": "Illustrations"
         },
-        "name": "Кристина Вербицкая · Валерий Корнеев"
+        "name": {
+          "ru": "Кристина Вербицкая · Валерий Корнеев",
+          "et": "Kristina Verbitskaja · Валерий Корнеев",
+          "en": "Kristina Verbitskaja · Валерий Корнеев"
+        }
       },
       {
         "role": {
@@ -8163,7 +8526,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Marek Allvee · Марек Аллвеэ"
+        "name": {
+          "ru": "Марек Аллвеэ",
+          "et": "Marek Allvee",
+          "en": "Marek Allvee"
+        }
       }
     ],
     "bibliographic_credits": "Kotjuh, Igor (1978-) [toimetaja]; Вербицкая, Кристина [illustreerija]; Корнеев, Валерий [illustreerija]; Allvee, Marek (1974-) [kujundaja]",
@@ -8222,12 +8589,6 @@
         ]
       }
     ],
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Nikolai Karajev"
-      }
-    },
     "ester_physical_description": "144, [2] lk. : ill. ; 20 cm",
     "pages_ester": "144, [2]"
   },
@@ -8334,7 +8695,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Marek Allvee · Марек Аллвеэ"
+        "name": {
+          "ru": "Марек Аллвеэ",
+          "et": "Marek Allvee",
+          "en": "Marek Allvee"
+        }
       }
     ],
     "bibliographic_credits": "Kotjuh, Igor (1978-) [koostaja]; Titova, Olga (1966-) [toimetaja]; Allvee, Marek (1974-) [kujundaja]; Котюх, Игорь (1978-) [koostaja]; Титова, Ольга (1966-) [toimetaja]; Аллвеэ, Марек [kujundaja]",
@@ -8349,17 +8714,6 @@
       "ru": "Трийну Ояр",
       "et": "Triinu Ojar",
       "en": "Triinu Ojar"
-    },
-    "author_index": {
-      "ru": [
-        "Triinu Laan (Трийну Ояр / Triinu Ojar)"
-      ],
-      "et": [
-        "Triinu Laan (Triinu Ojar)"
-      ],
-      "en": [
-        "Triinu Laan (Triinu Ojar)"
-      ]
     },
     "imprint": "Kite",
     "series": null,
@@ -8445,7 +8799,11 @@
           "et": "Tõlge",
           "en": "Translation"
         },
-        "name": "Igor Kotjuh · Игорь Котюх"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -8453,7 +8811,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Olga Titova · Ольга Титова"
+        "name": {
+          "ru": "Ольга Титова",
+          "et": "Olga Titova",
+          "en": "Olga Titova"
+        }
       },
       {
         "role": {
@@ -8461,7 +8823,11 @@
           "et": "Illustratsioonid",
           "en": "Illustrations"
         },
-        "name": "Marja-Liisa Plats · Марья-Лийза Платс"
+        "name": {
+          "ru": "Марья-Лийза Платс",
+          "et": "Marja-Liisa Plats",
+          "en": "Marja-Liisa Plats"
+        }
       },
       {
         "role": {
@@ -8469,7 +8835,11 @@
           "et": "Küljendus",
           "en": "Layout"
         },
-        "name": "Пеэтер Лауритс"
+        "name": {
+          "ru": "Пеэтер Лауритс",
+          "et": "Peeter Laurits",
+          "en": "Peeter Laurits"
+        }
       }
     ],
     "bibliographic_credits": "Kotjuh, Igor (1978-) [tõlkija]; Titova, Olga (1966-) [toimetaja]; Plats, Marja-Liisa (1984-) [illustreerija]",
@@ -8573,24 +8943,10 @@
         ]
       }
     ],
-    "schema_people": {
-      "author": {
-        "ru": {
-          "@type": "Person",
-          "name": "Трийну Ояр"
-        },
-        "et": {
-          "@type": "Person",
-          "name": "Triinu Ojar"
-        },
-        "en": {
-          "@type": "Person",
-          "name": "Triinu Ojar"
-        }
-      }
-    },
     "aliases": [
-      "Suur must koer ="
+      "Suur must koer =",
+      "Triinu Laan",
+      "Трийну Лаан"
     ],
     "subtitle_language": "ru",
     "ester_physical_description": "43 lk. ; 22 cm"
@@ -8600,10 +8956,11 @@
     "title": "Попытка партнерства",
     "title_language": "ru",
     "type": "book",
-    "author": "Igor Kotjuh",
-    "author_index": [
-      "Igor Kotjuh"
-    ],
+    "author": {
+      "ru": "Игорь Котюх",
+      "et": "Igor Kotjuh",
+      "en": "Igor Kotjuh"
+    },
     "imprint": "Kite",
     "series": null,
     "subtitle": "стихи и ессемы 2004-2008",
@@ -8641,7 +8998,11 @@
     "description_sources": [
       {
         "url": "https://igorkotjuh.com/wp-content/uploads/2022/10/Igor-Kotjuh_Partnerluse-katse-2008-2.pdf",
-        "label": "Igor Kotjuh"
+        "label": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       }
     ],
     "sources": [
@@ -8681,7 +9042,11 @@
           "et": "Koostaja",
           "en": "Compilation"
         },
-        "name": "Сильвер Силликсаар · Igor Kotjuh"
+        "name": {
+          "ru": "Сильвер Силликсаар · Игорь Котюх",
+          "et": "Silver Silliksaar · Igor Kotjuh",
+          "en": "Silver Silliksaar · Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -8689,7 +9054,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Marek Allvee · Марек Аллвеэ"
+        "name": {
+          "ru": "Марек Аллвеэ",
+          "et": "Marek Allvee",
+          "en": "Marek Allvee"
+        }
       },
       {
         "role": {
@@ -8697,7 +9066,11 @@
           "et": "Fotod",
           "en": "Photography"
         },
-        "name": "Дмитрий Котюх"
+        "name": {
+          "ru": "Дмитрий Котюх",
+          "et": "Dmitri Kotjuh",
+          "en": "Dmitri Kotjuh"
+        }
       }
     ],
     "bibliographic_credits": "Силликсаар, Сильвер [koostaja]; Allvee, Marek (1974-) [kujundaja]; Аллвеэ, Марек [kujundaja]",
@@ -8715,14 +9088,11 @@
         "b47464616"
       ]
     },
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Igor Kotjuh"
-      }
-    },
     "ester_physical_description": "88, [2] lk. : ill. ; 24 cm",
-    "pages_ester": "88, [2]"
+    "pages_ester": "88, [2]",
+    "aliases": [
+      "Igor Kotyukh"
+    ]
   },
   {
     "id": "almanac-2007-3",
@@ -8813,7 +9183,11 @@
           "et": "Kirjandusrühmitus",
           "en": "Literary group"
         },
-        "name": "Tuulelohe - Воздушный змей (TVZ)"
+        "name": {
+          "ru": "Tuulelohe - Воздушный змей (TVZ)",
+          "et": "Tuulelohe - Воздушный змей (TVZ)",
+          "en": "Tuulelohe - Воздушный змей (TVZ)"
+        }
       },
       {
         "role": {
@@ -8916,7 +9290,11 @@
           "et": "Kirjandusrühmitus",
           "en": "Literary group"
         },
-        "name": "Tuulelohe - Воздушный змей (TVZ)"
+        "name": {
+          "ru": "Tuulelohe - Воздушный змей (TVZ)",
+          "et": "Tuulelohe - Воздушный змей (TVZ)",
+          "en": "Tuulelohe - Воздушный змей (TVZ)"
+        }
       },
       {
         "role": {
@@ -8937,10 +9315,11 @@
     "title": "Зона неевклидовой геометрии",
     "title_language": "ru",
     "type": "book",
-    "author": "P. I Filimonov",
-    "author_index": [
-      "P. I Filimonov"
-    ],
+    "author": {
+      "ru": "П. И. Филимонов",
+      "et": "P. I. Filimonov",
+      "en": "P. I. Filimonov"
+    },
     "imprint": "Tuulelohe",
     "series": "first-flight",
     "series_no": 4,
@@ -9029,7 +9408,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Безфармашинов"
+        "name": {
+          "ru": "Безфармашинов",
+          "et": "Bezfarmašinov",
+          "en": "Bezfarmašinov"
+        }
       },
       {
         "role": {
@@ -9037,7 +9420,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Marek Allvee"
+        "name": {
+          "ru": "Марек Аллвеэ",
+          "et": "Marek Allvee",
+          "en": "Marek Allvee"
+        }
       }
     ],
     "bibliographic_credits": "Безфармашинов [toimetaja]; Allvee, Marek (1974-) [kujundaja]",
@@ -9055,24 +9442,23 @@
         "b24630238"
       ]
     },
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "P. I Filimonov"
-      }
-    },
     "ester_physical_description": "108, [1] lk. ; 20 cm",
-    "pages_ester": "108, [1]"
+    "pages_ester": "108, [1]",
+    "aliases": [
+      "П.И.Филимонов",
+      "P. I Filimonov"
+    ]
   },
   {
     "id": "b22002947",
     "title": "Мантры третьего порядка",
     "title_language": "ru",
     "type": "book",
-    "author": "P. I Filimonov",
-    "author_index": [
-      "P. I Filimonov"
-    ],
+    "author": {
+      "ru": "П. И. Филимонов",
+      "et": "P. I. Filimonov",
+      "en": "P. I. Filimonov"
+    },
     "imprint": "Tuulelohe",
     "series": "first-flight",
     "series_no": 3,
@@ -9159,7 +9545,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Безфармашинов"
+        "name": {
+          "ru": "Безфармашинов",
+          "et": "Bezfarmašinov",
+          "en": "Bezfarmašinov"
+        }
       },
       {
         "role": {
@@ -9167,7 +9557,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Marek Allvee"
+        "name": {
+          "ru": "Марек Аллвеэ",
+          "et": "Marek Allvee",
+          "en": "Marek Allvee"
+        }
       }
     ],
     "bibliographic_credits": "Безфармашинов [toimetaja]; Allvee, Marek (1974-) [kujundaja]",
@@ -9227,14 +9621,12 @@
         ]
       }
     ],
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "P. I Filimonov"
-      }
-    },
     "ester_physical_description": "73, [3] lk. ; 20 cm",
-    "pages_ester": "73, [3]"
+    "pages_ester": "73, [3]",
+    "aliases": [
+      "П.И.Филимонов",
+      "P. I Filimonov"
+    ]
   },
   {
     "id": "almanac-2006-1",
@@ -9323,7 +9715,11 @@
           "et": "Kirjandusrühmitus",
           "en": "Literary group"
         },
-        "name": "Tuulelohe - Воздушный змей (TVZ)"
+        "name": {
+          "ru": "Tuulelohe - Воздушный змей (TVZ)",
+          "et": "Tuulelohe - Воздушный змей (TVZ)",
+          "en": "Tuulelohe - Воздушный змей (TVZ)"
+        }
       },
       {
         "role": {
@@ -9415,7 +9811,11 @@
           "et": "Kirjandusrühmitus",
           "en": "Literary group"
         },
-        "name": "Tuulelohe - Воздушный змей (TVZ)"
+        "name": {
+          "ru": "Tuulelohe - Воздушный змей (TVZ)",
+          "et": "Tuulelohe - Воздушный змей (TVZ)",
+          "en": "Tuulelohe - Воздушный змей (TVZ)"
+        }
       },
       {
         "role": {
@@ -9454,10 +9854,11 @@
     "title": "Летнее перемирие",
     "title_language": "ru",
     "type": "book",
-    "author": "Дмитрий Краснов",
-    "author_index": [
-      "Дмитрий Краснов"
-    ],
+    "author": {
+      "ru": "Дмитрий Краснов",
+      "et": "Dimitri Krasnov",
+      "en": "Dimitri Krasnov"
+    },
     "imprint": "Tuulelohe",
     "series": "first-flight",
     "series_no": 2,
@@ -9542,7 +9943,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "P. I Filimonov · П. И. Филимонов"
+        "name": {
+          "ru": "П. И. Филимонов",
+          "et": "P. I. Filimonov",
+          "en": "P. I. Filimonov"
+        }
       },
       {
         "role": {
@@ -9550,7 +9955,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Marek Allvee · Марек Аллвеэ"
+        "name": {
+          "ru": "Марек Аллвеэ",
+          "et": "Marek Allvee",
+          "en": "Marek Allvee"
+        }
       }
     ],
     "bibliographic_credits": "Filimonov, P. I (1975-) [toimetaja]; Allvee, Marek (1974-) [kujundaja]",
@@ -9568,12 +9977,6 @@
         "b24630238"
       ]
     },
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Дмитрий Краснов"
-      }
-    },
     "ester_physical_description": "38, [2] lk. ; 20 cm",
     "pages_ester": "38, [2]"
   },
@@ -9582,10 +9985,11 @@
     "title": "Муравейник",
     "title_language": "ru",
     "type": "book",
-    "author": "Ирина Мелякова",
-    "author_index": [
-      "Ирина Мелякова"
-    ],
+    "author": {
+      "ru": "Ирина Мелякова",
+      "et": "Irina Meljakova",
+      "en": "Irina Meljakova"
+    },
     "imprint": "Tuulelohe",
     "series": "first-flight",
     "series_no": 1,
@@ -9669,7 +10073,11 @@
           "et": "Toimetamine",
           "en": "Editing"
         },
-        "name": "Igor Kotjuh · Игорь Котюх"
+        "name": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       },
       {
         "role": {
@@ -9677,7 +10085,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Marek Allvee · Марек Аллвеэ"
+        "name": {
+          "ru": "Марек Аллвеэ",
+          "et": "Marek Allvee",
+          "en": "Marek Allvee"
+        }
       }
     ],
     "bibliographic_credits": "Kotjuh, Igor (1978-) [toimetaja]; Allvee, Marek (1974-) [kujundaja]",
@@ -9695,12 +10107,6 @@
         "b24630238"
       ]
     },
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Ирина Мелякова"
-      }
-    },
     "ester_physical_description": "38, [2] lk. ; 20 cm",
     "pages_ester": "38, [2]"
   },
@@ -9709,10 +10115,11 @@
     "title": "Когда наступит завтра?",
     "title_language": "ru",
     "type": "book",
-    "author": "Igor Kotjuh",
-    "author_index": [
-      "Igor Kotjuh"
-    ],
+    "author": {
+      "ru": "Игорь Котюх",
+      "et": "Igor Kotjuh",
+      "en": "Igor Kotjuh"
+    },
     "imprint": "Huma",
     "series": null,
     "subtitle": "стихи",
@@ -9751,7 +10158,11 @@
     "description_sources": [
       {
         "url": "https://igorkotjuh.com/kultuurikorraldaja/kirjastaja/",
-        "label": "Igor Kotjuh"
+        "label": {
+          "ru": "Игорь Котюх",
+          "et": "Igor Kotjuh",
+          "en": "Igor Kotjuh"
+        }
       }
     ],
     "sources": [
@@ -9803,7 +10214,11 @@
           "et": "Kujundus",
           "en": "Design"
         },
-        "name": "Marek Allvee · Марек Аллвеэ"
+        "name": {
+          "ru": "Марек Аллвеэ",
+          "et": "Marek Allvee",
+          "en": "Marek Allvee"
+        }
       }
     ],
     "bibliographic_credits": "Baljasnõi, Boriss (1957-) [eessõna autor]; Allvee, Marek (1974-) [kujundaja]; Балясный, Борис (1957-) [eessõna autor]; Аллвеэ, Марек [kujundaja]",
@@ -9822,13 +10237,10 @@
         "b47464616"
       ]
     },
-    "schema_people": {
-      "author": {
-        "@type": "Person",
-        "name": "Igor Kotjuh"
-      }
-    },
     "ester_physical_description": "62, [2] lk. : ill. ; 20 cm",
-    "pages_ester": "62, [2]"
+    "pages_ester": "62, [2]",
+    "aliases": [
+      "Igor Kotyukh"
+    ]
   }
 ]
